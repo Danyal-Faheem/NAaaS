@@ -1,0 +1,24 @@
+{
+ "_doc": "Rules for places outside Pakistan and for Indian-administered Kashmir.",
+ "population_floor": 100000,
+ "gated_village_only": {"country": "foreign", "city": "suppress", "_note": "What to do when the only Pakistani place of that name is a village. Countries are added, because the country is what the news means (China, Nepal). Cities are not, so a village name such as Jamalpur stays unplaced rather than Outside Pakistan."},
+ "iok_admin1_codes": {"IN": ["12", "41"], "_note": "GeoNames IN admin1: 12 = Jammu and Kashmir, 41 = Ladakh (checked: Srinagar, Jammu, Anantnag, Baramulla in 12; Leh, Kargil in 41). Towns from cities15000 only."},
+ "iok_alias_keys": ["srinagar", "jammu", "ladakh", "iiojk", "occupied kashmir", "مقبوضہ کشمیر", "سری نگر"],
+ "country_altlabel_short_keep": ["uk", "usa", "uae", "ksa", "drc"],
+ "_short_note": "English country altLabels of three characters or fewer are dropped unless listed here: ISO codes such as KP collide with Pakistani abbreviations.",
+ "urdu_dictionary_collisions": ["شام", "چین", "مالی", "قطر", "پیرو", "چلی", "ریاض", "مشہد"],
+ "_urdu_note": "These one-word Urdu names are also common words, so they are flagged ambiguous (شام evening, چین peace, مالی financial, قطر drop, پیرو follower, چلی chili, ریاض practice, مشہد martyrdom place).",
+ "qualified_phrases": [
+  {"key": "indian punjab", "cc": "IN"},
+  {"key": "east punjab", "cc": "IN"},
+  {"key": "بھارتی پنجاب", "cc": "IN"},
+  {"key": "hyderabad deccan", "cc": "IN"},
+  {"key": "hyderabad india", "cc": "IN"},
+  {"key": "indian hyderabad", "cc": "IN"},
+  {"key": "حیدرآباد دکن", "cc": "IN"},
+  {"key": "بھارتی حیدرآباد", "cc": "IN"},
+  {"key": "indian gujarat", "cc": "IN"},
+  {"key": "بھارتی گجرات", "cc": "IN"}
+ ],
+ "_qualified_note": "A shared name means the Pakistani place. Only these qualified forms point outside. Indian states are not an Admin level here, so they map to the country."
+}

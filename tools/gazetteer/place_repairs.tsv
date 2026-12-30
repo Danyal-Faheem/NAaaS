@@ -1,0 +1,461 @@
+source	area	name	area_name	why
+gn:1111714	PAK.003.005.005.005	Khan Banda	Samarbagh, Dir Lower	the census village list and another map say so
+gn:1111805	PAK.003.005.005.004	Rasha Dherai	Munda, Dir Lower	the census village list and another map say so
+gn:1111809	PAK.003.005.005.004	Rustam Banda	Munda, Dir Lower	the census village list and another map say so
+gn:1111824	PAK.003.005.005.004	Husainai	Munda, Dir Lower	the census village list and another map say so
+gn:1161981	PAK.005.004.005.003	Goth Rustam	Lakhi, Shikarpur	the official town table says so
+gn:1162051	PAK.001.005.002.002	Zorabad	Sar Kharan, Kharan	the census village list and another map say so
+gn:1162158	PAK.003.002.001.002	Zarkani	Daraban, D. I. Khan	the census village list and another map say so
+gn:1162193	PAK.003.004.002.002	Kamalizarah Khel	Karak, Karak	the census village list and another map say so
+gn:1162602	PAK.003.004.002.002	Wanki	Karak, Karak	the census village list and another map say so
+gn:1162790	PAK.005.002.003.002	Goth Muhammad Urs Lashari	Manjhand, Jamshoro	the census village list and another map say so
+gn:1162994	PAK.004.003.003.002	Udhoana	Jhang, Jhang	the census village list and another map say so
+gn:1163221	PAK.003.005.008.007	Topsin	Khawaza Khela, Swat	the census village list and another map say so
+gn:1163482	PAK.004.003.003.004	Thatti Ramun	Athara Hazari, Jhang	the census village list and another map say so
+gn:1163491	PAK.004.003.003.004	Thatti Nasrat	Athara Hazari, Jhang	the census village list and another map say so
+gn:1163499	PAK.004.003.003.004	Kotla Tatari	Athara Hazari, Jhang	the census village list and another map say so
+gn:1163509	PAK.004.003.003.004	Thatti Gul	Athara Hazari, Jhang	the census village list and another map say so
+gn:1163607	PAK.005.004.002.002	Thariri Hashim	Nasir Abad, Kambar Shahdad Kot	the census village list and another map say so
+gn:1163946	PAK.005.002.005.002	Goth Tando Sumro	Jhando Mari, Tando Allahyar	the census village list and another map say so
+gn:1164014	PAK.003.005.007.003	Taloon	Chakisar, Shangla	the census village list and another map say so
+gn:1164045	PAK.005.001.001.004	Talhar	Talhar, Badin	the official town table says so
+gn:1164152	PAK.004.003.003.002	Tahli Ghulaman	Jhang, Jhang	the census village list and another map say so
+gn:1164881	PAK.004.007.002.002	Sidhandi	Choa Saidan Shah, Chakwal	the census village list and another map say so
+gn:1165319	PAK.003.001.002.001	Shamoni Khattak	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:1165517	PAK.004.009.004.005	Shahpur City	Shahpur, Sargodha	the official town table says so
+gn:1165893	PAK.003.007.001.001	Sarwani	Charsadda, Charsadda	the census village list and another map say so
+gn:1166195	PAK.004.003.004.004	Sandhilianwali	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:1166220	PAK.004.006.003.003	Sanbal	Multan Saddar, Multan	the census village list and another map say so
+gn:1166312	PAK.004.007.004.003	Saljur	Kallar Sayaddan, Rawalpindi	the census village list and another map say so
+gn:1166325	PAK.004.003.003.002	Saliana	Jhang, Jhang	the census village list and another map say so
+gn:1166451	PAK.004.003.003.002	Sahe Sarwar	Jhang, Jhang	the census village list and another map say so
+gn:1166470	PAK.003.004.002.002	Saif Ali	Karak, Karak	the census village list and another map say so
+gn:1166542	PAK.004.003.003.002	Sahjar Kalasan	Jhang, Jhang	the census village list and another map say so
+gn:1166720	PAK.005.004.005.003	Rustam	Lakhi, Shikarpur	the official town table says so
+gn:1166752	PAK.004.007.001.001	Romian	Attock, Attock	the census village list and another map say so
+gn:1167007	PAK.004.009.004.001	Rato Kala	Bhalwal, Sargodha	the census village list and another map say so
+gn:1167093	PAK.004.007.003.002	Rariala Jagu	Jhelum, Jhelum	the census village list and another map say so
+gn:1167398	PAK.004.005.002	Raiwind	Lahore	a tehsil of Lahore in the Punjab Statistical Pocket Book 2025 and in Wikidata; Lahore has no tehsils in this list
+gn:1167544	PAK.004.004.005.001	Qila Sobha Singh	Narowal, Narowal	the official town table says so
+gn:1167546	PAK.004.004.005.001	Kila Sobha Singh	Narowal, Narowal	the official town table says so
+gn:1167575	PAK.004.004.001.003	Qila Chanda Singh	Nowshera Virkan, Gujranwala	the census village list and another map say so
+gn:1167587	PAK.004.003.004.004	Qazi Ghalib	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:1168636	PAK.003.001.002.001	Pahar Khel	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:1169375	PAK.004.003.004.004	Nanka Gidar	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:1169994	PAK.004.001.002.001	Mubarakpur	Ahmadpur East, Bahawalpur	the official town table says so
+gn:1170175	PAK.004.009.004.003	Mobārewāla	Sahiwal, Sargodha	the census village list and another map say so
+gn:1170198	PAK.005.005.002.001	Milhriyo Charan	Chachro, Tharparkar	the census village list and another map say so
+gn:1170312	PAK.005.004.002.001	Miro Khan	Meero Khan, Kambar Shahdad Kot	the official town table says so
+gn:1170665	PAK.004.007.004.002	Mator	Kahuta, Rawalpindi	the census village list and another map say so
+gn:1170669	PAK.003.005.006.001	Matkanai	Batkhela, Malakand	the census village list and another map say so
+gn:1170826	PAK.004.006.002.002	Mari Bhagu Khan	Kahror Pacca, Lodhran	the census village list and another map say so
+gn:1171049	PAK.004.007.003.001	Mangla	Dina, Jhelum	the official town table says so
+gn:1171106	PAK.004.002.001.002	Mandoos Wala	Dera Ghazi Khan, Dera Ghazi Khan	the census village list and another map say so
+gn:1171584	PAK.005.002.006.002	Mahi Laghari	Tando Ghulam Hyder, Tando Muhammad Khan	the census village list and another map say so
+gn:1172307	PAK.004.003.003.004	Lal Datri	Athara Hazari, Jhang	the census village list and another map say so
+gn:1172548	PAK.004.005.004.002	Kothiala Saiyidan	Muridke, Sheikhupura	the census village list and another map say so
+gn:1172589	PAK.005.004.002.003	Kur Kamal	Qambar Ali Khan, Kambar Shahdad Kot	the census village list and another map say so
+gn:1172651	PAK.001.002.002.002	Kentdār	Dasht, Kech	the census village list and another map say so
+gn:1172867	PAK.004.003.003.002	Kot Sukha	Jhang, Jhang	the census village list and another map say so
+gn:1172904	PAK.005.002.003.001	Koti	Kotri, Jamshoro	the official town table says so
+gn:1173334	PAK.004.007.003.002	Kot Basir	Jhelum, Jhelum	the census village list and another map say so
+gn:1173564	PAK.003.003.003.002	Kirpilian	Haripur, Haripur	the census village list and another map say so
+gn:1173667	PAK.004.003.003.002	Khutiana	Jhang, Jhang	the census village list and another map say so
+gn:1173841	PAK.004.007.003.001	Khokhar Agar Khan	Dina, Jhelum	the census village list and another map say so
+gn:1173907	PAK.004.001.001.003	Khachhiwala	Fort Abbas, Bahawalnagar	the official town table says so
+gn:1174062	PAK.001.005.002.001	Kharan	Kharan, Kharan	the official town table says so
+gn:1174139	PAK.004.006.003.003	Khanpur Maral	Multan Saddar, Multan	the census village list and another map say so
+gn:1174185	PAK.004.005.004.002	Khana Labana	Muridke, Sheikhupura	the census village list and another map say so
+gn:1174202	PAK.003.001.002.001	Khan Khel Mandazai	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:1174382	PAK.004.007.003.002	Khai Koliya	Jhelum, Jhelum	the census village list and another map say so
+gn:1174384	PAK.004.007.003.002	Khai Kotli	Jhelum, Jhelum	the census village list and another map say so
+gn:1174429	PAK.005.001.001.005	Khadhar	Tando Bago, Badin	the census village list and another map say so
+gn:1174550	PAK.003.002.001.005	Kat Shahani	Paroa, D. I. Khan	the census village list and another map say so
+gn:1174718	PAK.003.005.007.003	Karora	Chakisar, Shangla	the census village list and another map say so
+gn:1174990	PAK.003.004.002.002	Kandu Khel	Karak, Karak	the census village list and another map say so
+gn:1175285	PAK.003.005.006.002	Kaldara	Dargai, Malakand	the census village list and another map say so
+gn:1175515	PAK.004.003.004.004	Kachlamba	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:1175671	PAK.004.005.004.002	Joianwala	Muridke, Sheikhupura	the census village list and another map say so
+gn:1175727	PAK.001.004.001.001	Dzhilga	Dobandi, Killa Abdullah	the census village list and another map say so
+gn:1176200	PAK.004.003.003.004	Jand Mali	Athara Hazari, Jhang	the census village list and another map say so
+gn:1176452	PAK.003.007.004.003	Jahangira	Jehangira, Nowshera	the official town table says so
+gn:1177073	PAK.004.001.001.004	Badruwāla Mandi	Haroonabad, Bahawalnagar	the official town table says so
+gn:1177421	PAK.001.005.002.002	Gowazgi	Sar Kharan, Kharan	the census village list and another map say so
+gn:1177688	PAK.003.006.001.002	Gujar Garhi	Mardan, Mardan	the census village list and another map say so
+gn:1178445	PAK.004.003.003.002	Ghughiana	Jhang, Jhang	the census village list and another map say so
+gn:1178528	PAK.005.004.002.007	Gaji Guhawar	Warah, Kambar Shahdad Kot	the official town table says so
+gn:1178560	PAK.005.004.003.001	Ghauspur	Kandh Kot, Kashmore	the official town table says so
+gn:1178616	PAK.003.007.001.001	Gharambak	Charsadda, Charsadda	the census village list and another map say so
+gn:1178936	PAK.003.002.001.002	Gara Khan	Daraban, D. I. Khan	the census village list and another map say so
+gn:1179660	PAK.005.004.004.002	Dokri	Dokri, Larkana	the official town table says so
+gn:1179882	PAK.004.003.003.002	Dhoin Muhammad	Jhang, Jhang	the census village list and another map say so
+gn:1180133	PAK.004.006.002.002	Dhanot	Kahror Pacca, Lodhran	the official town table says so
+gn:1180344	PAK.005.006.001.003	Dehat	Mehrab Pur, Naushahro Feroze	the census village list and another map say so
+gn:1180545	PAK.004.003.004.004	Dargahipur	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:1180598	PAK.003.002.001.005	Daraban Khurd	Paroa, D. I. Khan	the census village list and another map say so
+gn:1180742	PAK.004.007.001.001	Dakhner	Attock, Attock	the census village list and another map say so
+gn:1180967	PAK.004.007.003.001	Chakian	Dina, Jhelum	the census village list and another map say so
+gn:1181146	PAK.003.007.001.001	Chakar	Charsadda, Charsadda	the census village list and another map say so
+gn:1181361	PAK.004.003.004.004	Chauntra Sargana	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:1181365	PAK.004.005.003.001	Chauhra Saghar	Nankana Sahib, Nankana Sahib	the census village list and another map say so
+gn:1181492	PAK.004.002.003.003	Bet Chanwala	Kot Addu, Muzaffargarh	the census village list and another map say so
+gn:1181503	PAK.003.004.002.002	Chani Khel	Karak, Karak	the census village list and another map say so
+gn:1181515	PAK.004.001.002.001	Chani Goth	Ahmadpur East, Bahawalpur	the official town table says so
+gn:1181546	PAK.004.003.003.004	Chandia Nasheb	Athara Hazari, Jhang	the census village list and another map say so
+gn:1181745	PAK.004.009.004.007	Chak Misran	Bhera, Sargodha	the census village list and another map say so
+gn:1181799	PAK.004.007.003.002	Chak Jamal	Jhelum, Jhelum	the census village list and another map say so
+gn:1181894	PAK.005.004.002.006	Chakar Sultan	Sijawal Junejo, Kambar Shahdad Kot	the census village list and another map say so
+gn:1181942	PAK.004.006.003.004	Chah Miran Khan	Shujabad, Multan	the census village list and another map say so
+gn:1182009	PAK.004.003.003.004	Buta Kotla	Athara Hazari, Jhang	the census village list and another map say so
+gn:1182157	PAK.001.005.002.003	Bunap	Tomulk, Kharan	the census village list and another map say so
+gn:1182166	PAK.004.003.003.002	Bulha Patoāna	Jhang, Jhang	the census village list and another map say so
+gn:1182295	PAK.005.007.002.008	Bozdar	Thari Meer Wah, Khairpur	the official town table says so
+gn:1182416	PAK.004.003.003.002	Binddi Patoana Kalan	Jhang, Jhang	the census village list and another map say so
+gn:1182432	PAK.004.007.004.003	Bimma Gangal	Kallar Sayaddan, Rawalpindi	the census village list and another map say so
+gn:1182645	PAK.004.006.003.002	Bhakal Bhir	Multan City, Multan	the census village list and another map say so
+gn:1182989	PAK.004.003.003.002	Bela Bagar	Jhang, Jhang	the census village list and another map say so
+gn:1182996	PAK.004.003.003.004	Bela	Athara Hazari, Jhang	the census village list and another map say so
+gn:1183023	PAK.003.001.002.001	Bega Tajazai	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:1183035	PAK.004.005.004.002	Bedādpur	Muridke, Sheikhupura	the census village list and another map say so
+gn:1183343	PAK.003.001.002.002	Bargi	Serai Naurang, Lakki Marwat	the census village list and another map say so
+gn:1183755	PAK.003.001.002.001	Bakhmal Ahmadzai	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:1184111	PAK.003.001.002.001	Bachakan Ahmadzai	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:1184188	PAK.003.004.002.002	Azar Khel	Karak, Karak	the census village list and another map say so
+gn:1184813	PAK.004.007.003.001	Aima Bari	Dina, Jhelum	the census village list and another map say so
+gn:1184967	PAK.003.002.001.005	Ada Khianra	Paroa, D. I. Khan	the census village list and another map say so
+gn:1330346	PAK.004.005.004.002	Chak Santa	Muridke, Sheikhupura	the census village list and another map say so
+gn:1330354	PAK.004.005.004.002	Khanna Rangrān	Muridke, Sheikhupura	the census village list and another map say so
+gn:1330363	PAK.004.005.004.002	Bhaianwala Khurd	Muridke, Sheikhupura	the census village list and another map say so
+gn:1330376	PAK.004.005.004.002	Dalāwariān	Muridke, Sheikhupura	the census village list and another map say so
+gn:1330536	PAK.004.005.004.001	Thikriwala	Ferozewala, Sheikhupura	the census village list and another map say so
+gn:1330644	PAK.004.005.003.001	Nankāna	Nankana Sahib, Nankana Sahib	the official town table says so
+gn:1331579	PAK.004.005.004.001	Maral	Ferozewala, Sheikhupura	the census village list and another map say so
+gn:1338259	PAK.001.007.003.002	Naraizai	Zhob, Zhob	the census village list and another map say so
+gn:1341055	PAK.003.007.004.001	Tar Khel	Nowshera, Nowshera	the census village list and another map say so
+gn:1342310	PAK.001.001.006.001	Mirza Khan	Dasht Spenzend, Mastung	the census village list and another map say so
+gn:1357189	PAK.005.004.002.001	Drib Chandio	Meero Khan, Kambar Shahdad Kot	the census village list and another map say so
+gn:1357505	PAK.005.004.004.003	Phati Bilāwal	Larkana, Larkana	the census village list and another map say so
+gn:1359750	PAK.005.002.005.003	Khowāja	Tando Allahyar, Tando Allahyar	the official town table says so
+gn:1371293	PAK.004.004.004.001	Wara Chamian	Malakwal, Mandi Bahauddin	the census village list and another map say so
+gn:1378500	PAK.003.003.003.001	Kali Lar	Ghazi, Haripur	the census village list and another map say so
+gn:1378525	PAK.003.003.003.001	Koprai	Ghazi, Haripur	the census village list and another map say so
+gn:1379430	PAK.004.007.003.001	Basti Sohn	Dina, Jhelum	the census village list and another map say so
+gn:1379431	PAK.004.007.003.001	Dhok Sohan	Dina, Jhelum	the census village list and another map say so
+gn:1379621	PAK.004.007.003.004	Hathia	Sohawa, Jhelum	the census village list and another map say so
+gn:1380549	PAK.004.004.006.001	Bhaunanwali	Daska, Sialkot	the census village list and another map say so
+gn:1381627	PAK.004.004.001.002	Thatta	Kamoke, Gujranwala	the census village list and another map say so
+gn:1385049	PAK.003.006.002.004	Sikandare Kalle	Razzar, Swabi	the census village list and another map say so
+gn:1386728	PAK.004.004.006.004	Kapurowali	Sialkot, Sialkot	the census village list and another map say so
+gn:1406803	PAK.003.003.001.001	Barbin	Abbottabad, Abbottabad	the census village list and another map say so
+gn:1406817	PAK.003.003.001.001	Pattan Khurd	Abbottabad, Abbottabad	the census village list and another map say so
+gn:1410752	PAK.001.003.006.001	Habibkot	Gandakha, Usta Mohammad	the census village list and another map say so
+gn:1413010	PAK.004.004.006.001	Phangat	Daska, Sialkot	the census village list and another map say so
+gn:1413060	PAK.004.004.001.004	Chak San	Wazirabad, Gujranwala	the census village list and another map say so
+gn:1413077	PAK.004.004.001.001	Kotli Bakha	Gujranwala, Gujranwala	the census village list and another map say so
+gn:1418936	PAK.003.002.001.001	Hawassi	D. I. Khan, D. I. Khan	the census village list and another map say so
+gn:1418970	PAK.003.002.001.005	Mahmud Bhatti	Paroa, D. I. Khan	the census village list and another map say so
+gn:1418972	PAK.003.002.001.005	Juma	Paroa, D. I. Khan	the census village list and another map say so
+gn:1418980	PAK.003.002.001.005	Umar Baba	Paroa, D. I. Khan	the census village list and another map say so
+gn:1419144	PAK.003.002.001.005	Ghulam Koti	Paroa, D. I. Khan	the census village list and another map say so
+gn:1419146	PAK.003.002.001.005	Kulachiwala	Paroa, D. I. Khan	the census village list and another map say so
+gn:1419147	PAK.003.002.001.005	Qayyum Nagar	Paroa, D. I. Khan	the census village list and another map say so
+gn:1420713	PAK.003.003.003.001	Kapla	Ghazi, Haripur	the census village list and another map say so
+gn:1447067	PAK.003.005.005.004	Inzaro Banda	Munda, Dir Lower	the census village list and another map say so
+gn:1452778	PAK.003.001.002.001	Manzar Faqir Khan	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+gn:6270796	PAK.001.001.006.001	Mirza Khan	Dasht Spenzend, Mastung	the census village list and another map say so
+gn:7067642	PAK.001.005.002.002	Bangalzai	Sar Kharan, Kharan	the census village list and another map say so
+gn:7067726	PAK.003.004.002.002	Baroohwal Kili	Karak, Karak	the census village list and another map say so
+gn:7081307	PAK.004.007.004.003	Chhapri Akku	Kallar Sayaddan, Rawalpindi	the census village list and another map say so
+gn:7081527	PAK.004.007.004.002	Bhura Nauroz	Kahuta, Rawalpindi	the census village list and another map say so
+gn:7081532	PAK.004.007.004.002	Bhura Hayal	Kahuta, Rawalpindi	the census village list and another map say so
+gn:7081541	PAK.004.007.004.003	Sadiot	Kallar Sayaddan, Rawalpindi	the census village list and another map say so
+gn:7081562	PAK.004.007.004.002	Dakhali Raigan	Kahuta, Rawalpindi	the census village list and another map say so
+gn:7101143	PAK.004.007.003.001	Kotla Dattan	Dina, Jhelum	the census village list and another map say so
+gn:7101150	PAK.004.007.003.002	Chak Jamāl	Jhelum, Jhelum	the census village list and another map say so
+gn:7110412	PAK.001.001.003.001	Shahr Zard Baj	Khuzdar, Khuzdar	the census village list and another map say so
+gn:7110418	PAK.001.001.003.001	Thasar	Khuzdar, Khuzdar	the census village list and another map say so
+gn:7326194	PAK.001.005.002.002	Kili Hāsil Khān	Sar Kharan, Kharan	the census village list and another map say so
+gn:7326200	PAK.001.005.002.002	Kili Sheyan	Sar Kharan, Kharan	the census village list and another map say so
+gn:7326210	PAK.001.005.002.002	Siāh Tāgazzi	Sar Kharan, Kharan	the census village list and another map say so
+gn:7326212	PAK.001.005.002.002	Seyahtagzi	Sar Kharan, Kharan	the census village list and another map say so
+gn:7405053	PAK.004.003.003.004	Bela Shahr	Athara Hazari, Jhang	the census village list and another map say so
+gn:7465300	PAK.004.004.005.001	Tatke	Narowal, Narowal	the census village list and another map say so
+gn:7497810	PAK.005.005.002.003	Vingi	Diplo, Tharparkar	the census village list and another map say so
+gn:7610226	PAK.001.005.002.002	Miskan Kalat	Sar Kharan, Kharan	the census village list and another map say so
+gn:7610229	PAK.001.005.002.002	Bashur	Sar Kharan, Kharan	the census village list and another map say so
+gn:7610231	PAK.001.005.002.002	Kili Haji Abdul Majid	Sar Kharan, Kharan	the census village list and another map say so
+gn:8300244	PAK.005.006.003.002	Mari Sabar	Daur, Shaheed Benazir Abad	the census village list and another map say so
+gn:8354877	PAK.005.004.002.006	Goth Ali Hasan Brahui	Sijawal Junejo, Kambar Shahdad Kot	the census village list and another map say so
+gn:10979098	PAK.001.005.001.002	Reko Diq	Nokkundi, Chagai	surface lease SL-211 of 15 December 2022, quoted in the project assessment on adb.org
+gn:11068690	PAK.004.007.003.001	Chakoha	Dina, Jhelum	the census village list and another map say so
+gn:11081312	PAK.004.004.005.002	Chak Talla	Shakargarh, Narowal	the census village list and another map say so
+gn:11081317	PAK.004.004.005.002	Chak Shaman	Shakargarh, Narowal	the census village list and another map say so
+gn:11081490	PAK.004.004.005.003	Jindhar	Zafarwal, Narowal	the census village list and another map say so
+gn:11230036	PAK.001.005.002.002	Tagazi	Sar Kharan, Kharan	the census village list and another map say so
+gn:11230054	PAK.001.005.002.002	Jalalzai	Sar Kharan, Kharan	the census village list and another map say so
+gn:11231625	PAK.001.005.002.002	Kili Jalalzai	Sar Kharan, Kharan	the census village list and another map say so
+gn:11347835	PAK.005.004.002.003	Faiz Muhammad Sial	Qambar Ali Khan, Kambar Shahdad Kot	the census village list and another map say so
+gn:11374437	PAK.005.007.002.005	Faqirabad	Kot Diji, Khairpur	the official town table says so
+gn:11416895	PAK.004.007.003.003	Chananpur	Pind Dadan Khan, Jhelum	the census village list and another map say so
+gn:11416912	PAK.004.007.003.003	Pithar Nadi	Pind Dadan Khan, Jhelum	the census village list and another map say so
+gn:11424717	PAK.003.003.007.002	Bandi Kainth	Mansehra, Mansehra	the census village list and another map say so
+gn:11466083	PAK.004.004.005.001	Khemonwali	Narowal, Narowal	the census village list and another map say so
+gn:11466265	PAK.004.004.005.001	Mehmonwali	Narowal, Narowal	the census village list and another map say so
+gn:11491927	PAK.004.003.004.004	Lala Mehr Chand	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+gn:11497744	PAK.004.005.004.002	Khana Rangran	Muridke, Sheikhupura	the census village list and another map say so
+gn:11510703	PAK.004.005.004.002	Sharifpura	Muridke, Sheikhupura	the census village list and another map say so
+gn:11539046	PAK.004.003.002.006	Jalli Fathiana	Tandlian Wala, Faisalabad	the census village list and another map say so
+gn:11571980	PAK.005.004.002.001	Goth Miro Khan	Meero Khan, Kambar Shahdad Kot	the official town table says so
+gn:12524493	PAK.001.002.003.004	Gichk	Gichk, Panjgur	the census village list and another map say so
+gn:13406484	PAK.005.004.002.006	Goth Mastoi	Sijawal Junejo, Kambar Shahdad Kot	the census village list and another map say so
+wd:Q142571	PAK.003.007.002.002	Jamrud	Jamrud, Khyber	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q383740	PAK.004.007.002.003	Malot	Kallar Kahar, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q1740586	PAK.001.005.002.001	Kharan	Kharan, Kharan	the official town table says so
+wd:Q2578608	PAK.003.001.002.001	Lakki Marwat	Lakki Marwat, Lakki Marwat	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q2592655	PAK.001.001.006.003	Mastung	Mastung, Mastung	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q2657702	PAK.005.002.003.001	Kotri	Kotri, Jamshoro	the official town table says so
+wd:Q2887268	PAK.004.007.002.004	Basra	Tala Gang, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q3246255	-	Fort Abbas Tehsil		its point lies in another district than the one Wikidata states
+wd:Q3249928	PAK.005.004.004.002	Dokri	Dokri, Larkana	the official town table says so
+wd:Q3311357	PAK.004.007.002.002	Dandot	Choa Saidan Shah, Chakwal	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q3335485	-	Khokhrapar		its point lies in another district than the one Wikidata states
+wd:Q3523886	PAK.004.006.001.002	Raipur	Kabirwala, Khanewal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q3695091	-	Gawalmandi		its point lies in another district than the one Wikidata states
+wd:Q3695880	PAK.004.002.004.004	Rojhan	Rojhan, Rajanpur	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q3828195	PAK.004.009.004.005	Shahpur	Shahpur, Sargodha	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q4155261	-	Daud Khel		its point lies in another district than the one Wikidata states
+wd:Q4159993	PAK.003.007.004.003	Jehangira	Jehangira, Nowshera	the official town table says so
+wd:Q4494956	PAK.003.003.003.002	Khalabat Township	Haripur, Haripur	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4663646	PAK.004.009.003.002	Abba Khel	Mianwali, Mianwali	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4681366	-	Addowal		its point lies in another district than the one Wikidata states
+wd:Q4682643	PAK.004.007.004.004	Adiala	Rawalpindi, Rawalpindi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4688896	PAK.004.005.002	Raiwind	Lahore	a tehsil of Lahore in the Punjab Statistical Pocket Book 2025 and in Wikidata; Lahore has no tehsils in this list
+wd:Q4695196	PAK.004.005.001.004	Ahlowal	Pattoki, Kasur	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4696143	-	Ahmedpur Sial		its point lies in another district than the one Wikidata states
+wd:Q4700829	PAK.003.005.008.005	Akhun Kalai	Kabal, Swat	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q4726837	PAK.004.004.001.004	Alipur Chatha	Wazirabad, Gujranwala	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q4740924	-	Amb		its point lies in another district than the one Wikidata states
+wd:Q4741018	-	Ambar		its point lies in another district than the one Wikidata states
+wd:Q4784692	PAK.004.003.001.002	Arbianwala	Chiniot, Chiniot	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q4813276	PAK.004.003.003.004	Athara Hazari	Athara Hazari, Jhang	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q4838011	-	Babozai		its point lies in another district than the one Wikidata states
+wd:Q4838044	PAK.001.007.001.002	Babu China	Muslim Bagh, Killa Saifullah	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4841831	-	Baghdada		its point lies in another district than the one Wikidata states
+wd:Q4841881	-	Baghiana Kalan		its point lies in another district than the one Wikidata states
+wd:Q4842539	-	Baherwal Kalan		its point lies in another district than the one Wikidata states
+wd:Q4849390	PAK.003.006.001.004	Bakhshali	Rustam, Mardan	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4858054	-	Bara Tehsil		its point lies in another district than the one Wikidata states
+wd:Q4861099	-	Barkot, Khyber Pakhtunkhwa		its point lies in another district than the one Wikidata states
+wd:Q4880669	-	Beharaj		its point lies in another district than the one Wikidata states
+wd:Q4880676	-	Beharwal Kalan		its point lies in another district than the one Wikidata states
+wd:Q4880978	-	Behram Khel		its point lies in another district than the one Wikidata states
+wd:Q4900505	PAK.004.007.004.001	Bhadana	Gujar Khan, Rawalpindi	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q4900750	PAK.004.005.001.003	Bhai Kot	Kot Radha Kishen, Kasur	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4902041	-	Bhopay Wal		its point lies in another district than the one Wikidata states
+wd:Q4902190	PAK.004.007.004.002	Bhura Hayal	Kahuta, Rawalpindi	the census village list and another map say so
+wd:Q4902558	-	Biari		its point lies in another district than the one Wikidata states
+wd:Q4917327	PAK.004.007.003.004	Bishan Daur	Sohawa, Jhelum	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4938278	-	Boi, Khyber Pakhtunkhwa		its point lies in another district than the one Wikidata states
+wd:Q4938742	-	Boken		its point lies in another district than the one Wikidata states
+wd:Q4947107	PAK.004.006.003.003	Bosan	Multan Saddar, Multan	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4982672	PAK.004.005.003.001	Bucheki	Nankana Sahib, Nankana Sahib	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q4986164	-	Bugga		its point lies in another district than the one Wikidata states
+wd:Q4998882	-	Burj Jeway Khan		its point lies in another district than the one Wikidata states
+wd:Q5068209	PAK.004.007.003.002	Chak Jamal	Jhelum, Jhelum	the census village list and another map say so
+wd:Q5068244	-	Chak No. 18		its point lies in another district than the one Wikidata states
+wd:Q5068260	-	Chak No. 454 JB Koriana		its point lies in another district than the one Wikidata states
+wd:Q5068370	PAK.004.007.004.004	Chaklala	Rawalpindi, Rawalpindi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5068742	-	Chalgari		its point lies in another district than the one Wikidata states
+wd:Q5069499	PAK.005.002.005.001	Chambar	Chamber, Tando Allahyar	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5089044	XJK.002.001.003.002	Chechian	Mirpur, Mirpur	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5089614	-	Chehr Gali		its point lies in another district than the one Wikidata states
+wd:Q5099044	PAK.004.004.004.002	Chak No. 1 Chillianwala Station	Mandi Bahauddin, Mandi Bahauddin	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q5124507	-	Civil Lines, Faisalabad		its point lies in another district than the one Wikidata states
+wd:Q5211788	-	Dalyala		its point lies in another district than the one Wikidata states
+wd:Q5215730	-	Dando		its point lies in another district than the one Wikidata states
+wd:Q5222125	-	Daraza		its point lies in another district than the one Wikidata states
+wd:Q5224218	PAK.003.001.002.001	Darra Tang	Lakki Marwat, Lakki Marwat	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5268026	-	Dewala		its point lies in another district than the one Wikidata states
+wd:Q5268797	PAK.004.007.004.004	Dhalla	Rawalpindi, Rawalpindi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5269015	PAK.004.006.002.002	Dhanote	Kahror Pacca, Lodhran	the official town table says so
+wd:Q5269525	-	Dheri		its point lies in another district than the one Wikidata states
+wd:Q5276689	PAK.004.004.001.004	Dilawar Cheema	Wazirabad, Gujranwala	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5445217	-	Ferozewala		its point lies in another district than the one Wikidata states
+wd:Q5524452	PAK.003.007.004.003	Garu	Jehangira, Nowshera	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5555250	-	Ghakhar Mandi		its point lies in another district than the one Wikidata states
+wd:Q5555308	PAK.003.005.008.005	Ghamjaba	Kabal, Swat	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5556092	PAK.004.007.002.001	Ghazial	Chakwal, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5559462	PAK.001.002.003.004	Gichk	Gichk, Panjgur	the census village list and another map say so
+wd:Q5564949	-	Gishkaur		its point lies in another district than the one Wikidata states
+wd:Q5577346	-	Gogera		its point lies in another district than the one Wikidata states
+wd:Q5580538	PAK.004.009.002.004	Golewali	Quaidabad, Khushab	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5584161	-	Gop-e-Rah		its point lies in another district than the one Wikidata states
+wd:Q5636814	PAK.004.005.001.004	Habibabad	Pattoki, Kasur	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q5640010	PAK.003.007.001.002	Hajizai	Shabqadar, Charsadda	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q5662968	PAK.004.001.001.004	Haroonabad	Haroonabad, Bahawalnagar	the official town table says so
+wd:Q5878546	XJK.002.001.002.006	Holar	Sehnsa, Kotli	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6125882	-	Jalal Khan		its point lies in another district than the one Wikidata states
+wd:Q6127787	-	Jamber		its point lies in another district than the one Wikidata states
+wd:Q6164352	PAK.004.007.002.001	Jaswal	Chakwal, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6190999	-	Jhatla		its point lies in another district than the one Wikidata states
+wd:Q6191005	PAK.004.009.004.005	Jhawarian	Shahpur, Sargodha	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6191110	-	Jhok		other places of this name in the news
+wd:Q6217245	-	Johar Town		its point lies in another district than the one Wikidata states
+wd:Q6349970	-	Kala Shah Kaku		its point lies in another district than the one Wikidata states
+wd:Q6351785	PAK.001.006.001.002	Kalchas	Phelawagh, Dera Bugti	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6352036	PAK.004.004.003.001	Kaleke	Hafizabad, Hafizabad	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6355755	PAK.004.005.003.001	Kamalpur	Nankana Sahib, Nankana Sahib	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q6355798	-	Kaman		its point lies in another district than the one Wikidata states
+wd:Q6373395	PAK.004.007.002.001	Karsal	Chakwal, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6400809	PAK.004.007.004.004	Khasala Kalan	Rawalpindi, Rawalpindi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6400811	PAK.004.007.004.004	Khasala Khurd	Rawalpindi, Rawalpindi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6402989	PAK.003.006.002.001	Khunda	Lahor, Swabi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6402991	PAK.004.007.001.005	Khunda	Jand, Attock	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6425896	PAK.004.007.004.004	Kohala	Rawalpindi, Rawalpindi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6425903	PAK.004.007.003.004	Kohali	Sohawa, Jhelum	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q6426173	-	Koi		its point lies in another district than the one Wikidata states
+wd:Q6433722	-	Kot Abbas Pura		its point lies in another district than the one Wikidata states
+wd:Q6433723	-	Kot Abdul Malik		its point lies in another district than the one Wikidata states
+wd:Q6433731	-	Kot Chandi		its point lies in another district than the one Wikidata states
+wd:Q6433759	-	Kot Paroya		its point lies in another district than the one Wikidata states
+wd:Q6433761	PAK.004.007.002.004	Kot Qazi	Tala Gang, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6433767	PAK.004.007.002.004	Kot Sarang	Tala Gang, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6443085	-	Kull		its point lies in another district than the one Wikidata states
+wd:Q6485711	PAK.004.003.001.003	Langar Makhdoom	Lalian, Chiniot	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6698736	PAK.004.009.004.004	Ludewala	Sargodha, Sargodha	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q6721086	-	Maan		its point lies in another district than the one Wikidata states
+wd:Q6723529	-	Machi Goth		its point lies in another district than the one Wikidata states
+wd:Q6733144	PAK.004.008.001.001	Mahant Darshan	Depalpur, Okara	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6739355	PAK.004.007.001.005	Makhad	Jand, Attock	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6743673	PAK.003.003.007.002	Malikpur	Mansehra, Mansehra	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6743680	PAK.004.007.004.001	Malikwal	Gujar Khan, Rawalpindi	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q6748028	-	Mandhra, Khyber Pakhtunkhwa		its point lies in another district than the one Wikidata states
+wd:Q6750383	-	Manjhu		its point lies in another district than the one Wikidata states
+wd:Q6750525	-	Manki, Khyber Pakhtunkhwa		its point lies in another district than the one Wikidata states
+wd:Q6794096	-	Mauza Sulemaan		its point lies in another district than the one Wikidata states
+wd:Q6827675	-	Miani		eight of eight uses in the news are other places or people
+wd:Q6827702	-	Mianwal		its point lies in another district than the one Wikidata states
+wd:Q6840640	-	Keris Valley		its point lies in another district than the one Wikidata states
+wd:Q6873861	PAK.005.004.002.001	Mirokhan	Meero Khan, Kambar Shahdad Kot	the official town table says so
+wd:Q6880691	-	Mita Khel		its point lies in another district than the one Wikidata states
+wd:Q6881608	PAK.005.006.001.005	Mithiani	Naushahro Feroze, Naushahro Feroze	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6897298	PAK.005.003.006.002	Mominabad	Orangi Town, West Karachi	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6932163	PAK.004.007.003.001	Mughalabad	Dina, Jhelum	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q6943021	-	Muslimabad		its point lies in another district than the one Wikidata states
+wd:Q6959521	-	Naich, Jhelum		its point lies in another district than the one Wikidata states
+wd:Q6960658	-	Nakka Khurd		its point lies in another district than the one Wikidata states
+wd:Q7048068	-	Nokjo		its point lies in another district than the one Wikidata states
+wd:Q7049747	-	Noonanwali		its point lies in another district than the one Wikidata states
+wd:Q7049903	PAK.005.002.003.004	Nooriabad	Thano Bula Khan, Jamshoro	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7062481	-	Notak		its point lies in another district than the one Wikidata states
+wd:Q7063934	-	Noushera		its point lies in another district than the one Wikidata states
+wd:Q7124521	PAK.003.001.002.001	Pahar Khel Thal	Lakki Marwat, Lakki Marwat	the census village list and another map say so
+wd:Q7124781	-	Paimal gakharan		its point lies in another district than the one Wikidata states
+wd:Q7144686	-	Pathan Kot		India's in the news
+wd:Q7180179	-	Phagwari		its point lies in another district than the one Wikidata states
+wd:Q7194989	-	Pind Ranjha		its point lies in another district than the one Wikidata states
+wd:Q7197449	PAK.004.007.002.001	Pipli Jhelum	Chakwal, Chakwal	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q7267025	PAK.005.002.002.004	Qasimabad	Qasimabad, Hyderabad	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7272950	-	Qureshian		its point lies in another district than the one Wikidata states
+wd:Q7285721	PAK.004.003.004.003	Rajana	Toba Tek Singh, Toba Tek Singh	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7289575	-	Ramin, Punjab		its point lies in another district than the one Wikidata states
+wd:Q7310638	PAK.001.005.001.002	Reko Diq	Nokkundi, Chagai	surface lease SL-211 of 15 December 2022, quoted in the project assessment on adb.org
+wd:Q7356428	-	Roda, Punjab		its point lies in another district than the one Wikidata states
+wd:Q7396516	-	Sabzazar		its point lies in another district than the one Wikidata states
+wd:Q7399463	-	Sahang		its point lies in another district than the one Wikidata states
+wd:Q7418399	PAK.005.002.005.001	Sanjar Chang	Chamber, Tando Allahyar	the official town table says so
+wd:Q7461241	-	Shah Allah Ditta		its point is a stand-in that three places share
+wd:Q7487730	PAK.004.007.001.004	Shamsabad	Hazro, Attock	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7491871	PAK.005.001.001.004	Talhar	Talhar, Badin	the official town table says so
+wd:Q7492984	-	Sheikho		its point lies in another district than the one Wikidata states
+wd:Q7494650	PAK.004.003.001.002	Sherabad	Chiniot, Chiniot	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q7501510	PAK.004.003.003.003	Shorkot	Shorkot, Jhang	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q7513398	-	Sihala		GeoNames has it in Islamabad; Wikidata states no district
+wd:Q7530286	PAK.003.003.003.001	Sirikot	Ghazi, Haripur	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7554580	PAK.003.003.003.002	Soha	Haripur, Haripur	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7554650	PAK.004.007.003.001	Sohan	Dina, Jhelum	the census village list and another map say so
+wd:Q7582374	-	Sra Dhaka		its point lies in another district than the one Wikidata states
+wd:Q7635722	PAK.003.007.001.001	Sukar	Charsadda, Charsadda	the census village list and another map say so
+wd:Q7660374	-	Syed Matto Shah		its point lies in another district than the one Wikidata states
+wd:Q7688248	-	Tatrinote		its point lies in another district than the one Wikidata states
+wd:Q7710826	PAK.005.004.004.003	Tharri	Larkana, Larkana	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q7784158	PAK.004.005.004.001	Thikriwala	Ferozewala, Sheikhupura	the census village list and another map say so
+wd:Q7784171	PAK.004.007.003.002	Thill	Jhelum, Jhelum	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q7881447	-	Umderzai		its point lies in another district than the one Wikidata states
+wd:Q9296477	PAK.004.007.003.001	Mangla	Dina, Jhelum	the official town table says so
+wd:Q9656252	PAK.004.004.006.003	Bhopalwala	Sambrial, Sialkot	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q10355799	PAK.004.004.005.001	Qila Sobha Singh	Narowal, Narowal	the official town table says so
+wd:Q11699498	PAK.004.003.004.004	Pir Mahal	Pir Mahal, Toba Tek Singh	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q15195247	PAK.004.005.002.002	Awan Town	Lahore City, Lahore	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q15227011	PAK.001.004.002.002	Huramzai	Huramzai, Pishin	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q15228859	-	Islamia Colony		its point lies in another district than the one Wikidata states
+wd:Q15232792	PAK.004.007.003.002	Kala Gujran	Jhelum, Jhelum	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q15243177	PAK.005.003.005.002	Lyari	Liyari Town, South Karachi	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q15244462	-	Mananwala		its point lies in another district than the one Wikidata states
+wd:Q15248566	PAK.004.001.001.003	Marot	Fort Abbas, Bahawalnagar	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q15260177	PAK.004.007.003.002	Muftian	Jhelum, Jhelum	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q15261022	-	Naroki		its point lies in another district than the one Wikidata states
+wd:Q15266704	-	Pir Wadhai		its point lies in another district than the one Wikidata states
+wd:Q15275018	PAK.004.003.004.004	Sandhilianwali	Pir Mahal, Toba Tek Singh	the census village list and another map say so
+wd:Q15402117	-	Bukhtiarabad Domki		its point lies in another district than the one Wikidata states
+wd:Q15982551	-	Hassan Town		its point lies in another district than the one Wikidata states
+wd:Q15983517	-	Padri Jo Goth		its point lies in another district than the one Wikidata states
+wd:Q16901328	XJK.002.001.002.005	Tatta Pani	Kotli, Kotli	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q16909074	PAK.004.003.004.001	Kot Ram Chand	Gojra, Toba Tek Singh	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q16961702	PAK.005.004.003.002	Guddu	Kashmore, Kashmore	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q17069225	-	Pacca Ghanghra		its point lies in another district than the one Wikidata states
+wd:Q17078172	PAK.004.003.004.001	Naya Lahore	Gojra, Toba Tek Singh	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q18378286	-	Muqeem Shah		its point lies in another district than the one Wikidata states
+wd:Q18920867	PAK.004.004.001.004	Nat Kalan	Wazirabad, Gujranwala	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q19894399	-	Nakkar Shamali		its point lies in another district than the one Wikidata states
+wd:Q20707161	-	Malakabad, Swat		its point lies in another district than the one Wikidata states
+wd:Q21283292	PAK.003.005.006.001	Totakan	Batkhela, Malakand	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q21283315	-	Odigram		its point lies in another district than the one Wikidata states
+wd:Q21283327	-	Qamber		its point lies in another district than the one Wikidata states
+wd:Q21283334	-	Tatta		its point lies in another district than the one Wikidata states
+wd:Q21574192	-	Mehram		its point lies in another district than the one Wikidata states
+wd:Q23808511	-	Kayian		its point lies in another district than the one Wikidata states
+wd:Q24260574	XJK.003.002.001	Minimarg	Astore, Astore	its point lies in Neelum, but Wikidata and the news say Astore
+wd:Q24929031	PAK.005.004.002.003	Sharifani	Qambar Ali Khan, Kambar Shahdad Kot	the census village list and another map say so
+wd:Q24942409	PAK.004.007.002.003	Jhamra	Kallar Kahar, Chakwal	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q25048480	-	Shah Pur		its point lies in another district than the one Wikidata states
+wd:Q25048484	PAK.003.004.003.001	Sher Kot	Kohat, Kohat	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q25048522	-	Sarwai		its point lies in another district than the one Wikidata states
+wd:Q25247510	-	Krappa		its point lies in another district than the one Wikidata states
+wd:Q25596186	PAK.004.003.002.004	Chak No. 655/G.B.	Jaranwala, Faisalabad	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q27962076	PAK.004.007.001.004	Dilawarabad	Hazro, Attock	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q31308379	-	Pither Nadi		its point lies in another district than the one Wikidata states
+wd:Q33465485	PAK.005.004.002.001	Mīro Khān	Meero Khan, Kambar Shahdad Kot	the official town table says so
+wd:Q48733131	-	Ghummanwala		its point lies in another district than the one Wikidata states
+wd:Q48805084	-	Ismail Khel, Bannu		its point lies in another district than the one Wikidata states
+wd:Q55603434	-	Aka Khel		its point lies in another district than the one Wikidata states
+wd:Q55604695	PAK.003.003.001.001	Bagh	Abbottabad, Abbottabad	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q56063108	-	Khanian, Mansehra		its point lies in another district than the one Wikidata states
+wd:Q58198994	-	Ittan Wali		its point lies in another district than the one Wikidata states
+wd:Q63384723	-	Malook Wali		its point lies in another district than the one Wikidata states
+wd:Q85998611	-	Ali Pur Sadat		its point lies in another district than the one Wikidata states
+wd:Q88972847	-	Mohlunke		its point lies in another district than the one Wikidata states
+wd:Q96678554	-	Sakesar		its point lies in another district than the one Wikidata states
+wd:Q97494748	-	Dhulli		its point lies in another district than the one Wikidata states
+wd:Q99519477	PAK.003.003.003.002	Kirpalian	Haripur, Haripur	the census village list and another map say so
+wd:Q101145616	-	Mian Sahib		"Mian Sahib" is a form of address
+wd:Q104857346	-	Chak 233 GB Kot Barseer		its point lies in another district than the one Wikidata states
+wd:Q106322343	-	Mir Muhammad		a person in the news
+wd:Q106322354	-	Rasool Pur, Kasur		its point lies in another district than the one Wikidata states
+wd:Q106726542	-	Verpal Chattha		its point lies in another district than the one Wikidata states
+wd:Q110122100	-	Chakri, Rawalpindi		its point lies in another district than the one Wikidata states
+wd:Q111936739	-	Philloki		its point lies in another district than the one Wikidata states
+wd:Q113158835	PAK.004.003.004.001	Chak 335 JB Doost Pur	Gojra, Toba Tek Singh	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q113158838	PAK.004.003.004.001	Chak 340 JB Bdaroo	Gojra, Toba Tek Singh	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q113484886	-	Shekhandeh		its point lies in another district than the one Wikidata states
+wd:Q115152145	-	Nazemabad, Gilgit-Baltistan		its point lies in another district than the one Wikidata states
+wd:Q115152559	-	Sialkot, Khyber Pakhtunkhwa		its point lies in another district than the one Wikidata states
+wd:Q115516902	-	Goharabad, Gilgit-Baltistan		its point lies in another district than the one Wikidata states
+wd:Q117481367	-	Adamwahan		its point lies in another district than the one Wikidata states
+wd:Q124540692	XJK.002.001.001.003	Kotli Gujjran	Samahni, Bhimber	its point lies in another district than the one Wikidata states, with this tehsil
+wd:Q125461718	PAK.003.005.004.002	Awi	Mulkhow Torkhow, Chitral Upper	its point lies in another district than the one Wikidata states; another source has the name there
+wd:Q125461789	-	Balim		its point lies in another district than the one Wikidata states
+wd:Q125749837	-	Nazarpur		its point lies in another district than the one Wikidata states
+wd:Q125749851	-	Haji Sobho Chandio		its point lies in another district than the one Wikidata states
+wd:Q130342475	-	Zehri, Balochistan		its point lies in another district than the one Wikidata states
+wd:Q136537174	-	Gangani		its point lies in another district than the one Wikidata states

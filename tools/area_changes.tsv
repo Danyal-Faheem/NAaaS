@@ -1,0 +1,7 @@
+id	field	old	new	why	date	checked	source
+PAK.003.004.003.005	parent	PAK.003.004.003	PAK.003.007.005	Hassan Khel is a tehsil of Peshawar	2023-03-01	2026-12-29	https://ecp.gov.pk/storage/files/3/kpk-election/lg7.pdf ; https://www.pbs.gov.pk (census 2023, Tables 1 and 31)
+PAK.001.006.004.001	parent	PAK.001.006.004	PAK.001.003.003	Bhag is a tehsil of Kachhi	2026-01-16	2026-12-29	https://ecp.gov.pk/storage/uploads/9keyS6DYD7v94mskQzO6q0dbSQeZCsLF3MsrzOVa.pdf ; https://www.pbs.gov.pk (census 2023, Tables 1 and 31)
+PAK.003.005.009.004	parent	PAK.003.005.009	PAK.003.005.005	Khall is in Lower Dir: its town Khal and 13 of the 17 villages that only one of the two districts has	2023-03-01	2026-12-29	https://lgkp.gov.pk/uploads/2015/04/Tehsil-Councils-and-Wards-Annex-B.pdf ; https://www.pbs.gov.pk (census 2023, Table 31)
+PAK.001.008.001.002	joins		PAK.001.008.001.001	two halves of one official tehsil, the only one of its district	2023-03-01	2026-12-29	https://www.pbs.gov.pk (census 2023, Table 1)
+PAK.003.005.008.009	joins		PAK.003.005.008.008	two halves of one official tehsil, Matta	2026-10-21	2026-12-29	https://ecp.gov.pk/storage/uploads/DxqNiwrpG9fMofs0jtz6MzRpUk8CgGlFwy8gBSJO.pdf ; https://www.pbs.gov.pk (census 2023, Table 1)
+PAK.003.005.008.008	name	Matta Shamozai	Matta	the name of the whole tehsil	2026-10-21	2026-12-29	https://ecp.gov.pk/storage/uploads/DxqNiwrpG9fMofs0jtz6MzRpUk8CgGlFwy8gBSJO.pdf ; https://www.pbs.gov.pk (census 2023, Table 1)
