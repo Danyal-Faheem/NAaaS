@@ -1,0 +1,2111 @@
+/* Arabic letters only, so a page without any loads neither font. The space stays out too: with it the browser would
+   take a line's height and baseline from Nastaliq. Licence: public/licences/noto-fonts.txt. */
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  src: url('./fonts/noto-nastaliq-urdu.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+600-6FF, U+750-77F, U+8A0-8FF, U+200C-200D, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  src: url('./fonts/noto-naskh-arabic.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+600-6FF, U+750-77F, U+8A0-8FF, U+200C-200D, U+FB50-FDFF, U+FE70-FEFF;
+}
+
+:root {
+  --ink: #1b2228;
+  --ink-soft: #4a565f;
+  --rule: #d8dde1;
+  --control: #7b868e;
+  --paper: #ffffff;
+  --wash: #f5f6f7;
+  --accent: #14557f;
+  --accent-wash: #e3eef6;
+  /* Circles hold every Event type, so they take none of the Event type colours. */
+  --circle: #2f3a42;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --nastaliq: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', var(--sans);
+  --naskh: 'Noto Naskh Arabic', var(--sans);
+  color-scheme: light;
+  font-family: var(--sans);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+p,
+ol,
+ul {
+  margin: 0;
+}
+
+ol,
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled,
+button[aria-disabled='true'] {
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid #0a5cc2;
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--accent);
+}
+
+.muted,
+.hint {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.button {
+  padding: 6px 12px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+}
+
+.button:hover {
+  background: var(--accent-wash);
+}
+
+.link {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.masthead {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.masthead h1 {
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.skip {
+  position: absolute;
+  top: 4px;
+  inset-inline-start: 8px;
+  padding: 6px 12px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  z-index: 11;
+}
+
+.skip:not(:focus) {
+  clip-path: inset(50%);
+  pointer-events: none;
+}
+
+.brand-line {
+  display: contents;
+}
+
+.tagline {
+  color: var(--ink-soft);
+}
+
+/* ---- Portal and news language ---- */
+
+.news-language {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.switch {
+  display: flex;
+}
+
+.portal-language {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+/* The names are in five scripts and styles. The system's own fonts have them, so none is loaded for them. */
+.portal-language select {
+  min-height: 28px;
+  padding: 3px 6px;
+  font: 14px / 1.45 var(--sans);
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+}
+
+.portal-language svg {
+  align-self: center;
+}
+
+.portal-language path {
+  fill: none;
+  stroke: var(--ink-soft);
+}
+
+/* At the far end, with the portal's language and the search. */
+.about-button {
+  margin-inline-start: auto;
+  padding: 3px 9px;
+}
+
+/* While the data loads there is no such button. */
+.brand-line + .portal-language {
+  margin-inline-start: auto;
+}
+
+.switch button {
+  padding: 3px 9px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+}
+
+.switch button + button {
+  border-inline-start: 0;
+}
+
+.switch button:first-child {
+  border-start-start-radius: 6px;
+  border-end-start-radius: 6px;
+}
+
+.switch button:last-child {
+  border-start-end-radius: 6px;
+  border-end-end-radius: 6px;
+}
+
+/* ---- Place search ---- */
+
+.search {
+  position: relative;
+  flex: 1 1 200px;
+  max-width: 340px;
+}
+
+.search input {
+  width: 100%;
+  min-height: 32px;
+  padding: 4px 8px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+}
+
+/* Over the map and its controls, and the list's sticky head. */
+.search-popup {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  left: 0;
+  max-height: min(420px, 60vh);
+  overflow-y: auto;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 14%);
+  z-index: 10;
+}
+
+.search [role='option'] {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.search [role='option'][aria-selected='true'] {
+  background: var(--accent-wash);
+}
+
+.search-heading {
+  margin: 0;
+  padding: 6px 10px 2px;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.search-headlines:not(:first-child) {
+  border-top: 1px solid var(--rule);
+}
+
+.search-names {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  font-weight: 600;
+}
+
+.search-names .nastaliq {
+  font-weight: 500;
+  line-height: 2;
+}
+
+.search-detail {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.search [role='option'][dir='rtl'] .search-detail {
+  text-align: right;
+}
+
+.search-note {
+  padding: 6px 10px;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.waiting {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+  padding: 16px;
+}
+
+/* ---- Panes ---- */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+.layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 256px minmax(0, 1fr) 380px;
+}
+
+.rail,
+.stage,
+.list {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* Each scrolls its own content, and must also contain it: the visually hidden text is absolutely
+   positioned, and would otherwise stretch the page instead. */
+.rail,
+.list {
+  position: relative;
+}
+
+.rail {
+  padding: 12px 14px 24px;
+  border-inline-end: 1px solid var(--rule);
+}
+
+.rail-toggle,
+.rail-end,
+.none-yet {
+  display: none;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+}
+
+.list {
+  border-inline-start: 1px solid var(--rule);
+}
+
+/* The list goes on below. */
+.scroll-cue {
+  position: sticky;
+  bottom: 0;
+  height: 28px;
+  margin-top: -28px;
+  background: linear-gradient(rgb(255 255 255 / 0%), rgb(255 255 255 / 85%));
+  pointer-events: none;
+}
+
+.scroll-cue.at-end {
+  visibility: hidden;
+}
+
+.scroll-cue button {
+  display: none;
+}
+
+/* ---- Filters ---- */
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.quick button {
+  flex: 1 0 auto;
+  padding: 4px 6px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+}
+
+.quick button[aria-pressed='true'],
+.switch button[aria-pressed='true'] {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.dates {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.field > span,
+.rail-title {
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 32px;
+  padding: 4px 8px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+}
+
+.field-problem {
+  color: #8c2108;
+}
+
+.list .field-problem {
+  padding: 8px 14px;
+}
+
+.choices {
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+
+.choices summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.summary-note {
+  margin-inline-start: auto;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.choices summary::after {
+  content: '+';
+  width: 1ch;
+  color: var(--ink-soft);
+}
+
+.choices[open] summary::after {
+  content: '\2212';
+}
+
+.choices summary {
+  list-style: none;
+}
+
+.choices summary::-webkit-details-marker {
+  display: none;
+}
+
+.choices fieldset {
+  margin: 6px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.choices-all {
+  display: flex;
+  gap: 16px;
+  font-size: 0.9rem;
+}
+
+.choices-all .link,
+.choices-more {
+  padding-block: 4px;
+}
+
+.choices-all [aria-disabled='true'] {
+  color: var(--ink-soft);
+  text-decoration: none;
+  cursor: default;
+}
+
+.choices-more {
+  margin-top: 2px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.check input {
+  margin: 0;
+  accent-color: var(--accent);
+  translate: 0 1px;
+}
+
+/* "Only" lies over the end of the row, or long names would break. It shows when the row is pointed at or has the focus. */
+.event-row {
+  position: relative;
+}
+
+.event-row .link {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  padding-inline: 10px 2px;
+  background: var(--paper);
+  opacity: 0;
+}
+
+.event-row:hover .link,
+.event-row .link:focus-visible {
+  opacity: 1;
+}
+
+/* ---- Source logos ---- */
+
+/* On white with a border, since some logos are transparent or nearly white. */
+.logo {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  overflow: hidden;
+  font: 600 11px / 1 var(--sans);
+  color: var(--ink-soft);
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  margin-inline-end: 6px;
+  vertical-align: middle;
+}
+
+.source-button {
+  padding: 0;
+  color: inherit;
+  text-align: start;
+  background: none;
+  border: 0;
+}
+
+.source-button > span {
+  display: flex;
+  align-items: center;
+}
+
+.source-button:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.source-row {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 25px;
+}
+
+/* The box alone would be too small to tap. Its middle stays where the Event types have theirs. */
+.source-row label {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-inline-start: -5px;
+}
+
+.source-row input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.source-row .hint {
+  margin-inline-start: auto;
+}
+
+.sign {
+  flex: none;
+  margin-inline-start: auto;
+  color: #7d3b00;
+}
+
+.hint + .sign {
+  margin-inline-start: 4px;
+}
+
+.sign path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+
+/* ---- Event type symbols ---- */
+
+.symbol {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  border-radius: 50%;
+  print-color-adjust: exact;
+  forced-color-adjust: none;
+}
+
+.symbol path {
+  fill: #fff;
+}
+
+.symbol.is-none {
+  border: 1.5px solid var(--ink-soft);
+}
+
+.marker-label .symbol {
+  box-shadow: 0 0 0 1.5px #fff;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tooltip-events {
+  display: grid;
+  gap: 3px;
+  margin-top: 5px;
+}
+
+.tooltip-events li,
+.groups dd {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin: 8px 0 4px;
+}
+
+.groups dt {
+  font-weight: 600;
+}
+
+.groups dd {
+  margin: 4px 0 0;
+}
+
+/* ---- Popups ---- */
+
+.popup {
+  width: min(420px, 100vw - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgb(0 0 0 / 25%);
+}
+
+.popup.is-wide {
+  width: min(720px, 100vw - 24px);
+}
+
+.popup[open] {
+  display: flex;
+}
+
+.popup::backdrop {
+  background: rgb(27 34 40 / 40%);
+}
+
+.popup form {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.popup-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.popup h2 {
+  outline: none;
+}
+
+.popup h3 {
+  margin-top: 10px;
+  font-size: inherit;
+}
+
+.popup.is-wide h2 {
+  font-size: 18px;
+}
+.popup.is-wide h3 {
+  margin-top: 12px; /* 20px with the gap */
+  font-size: 16px;
+}
+.popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--rule);
+}
+
+/* Close is at the far end, whatever comes before it. */
+.popup-actions :last-child {
+  margin-inline-start: auto;
+}
+
+/* ---- About ---- */
+
+.off-map li {
+  display: grid;
+  grid-template-columns: 13em 10em minmax(0, 1fr);
+  gap: 0 14px;
+  padding: 4px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.off-map li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.off-map li > :last-child {
+  grid-column: 3;
+  color: var(--ink-soft);
+}
+
+.missing-days {
+  columns: 20em;
+}
+
+.missing-days li {
+  break-inside: avoid;
+}
+
+.signs {
+  display: grid;
+  gap: 4px;
+}
+
+.signs li {
+  display: grid;
+  grid-template-columns: 14px 1fr;
+  gap: 10px;
+  align-items: baseline;
+}
+
+/* In the middle of the first line. */
+.signs li > :first-child {
+  align-self: start;
+  margin-top: calc((1lh - 14px) / 2);
+}
+
+.signs li > .key-control {
+  margin-top: calc(0.5lh - 1px);
+}
+
+/* On a phone, where the page itself scrolls. */
+:root:has(.popup[open]) {
+  overflow: hidden;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 14px;
+  margin: 4px 0;
+}
+
+.facts dt {
+  color: var(--ink-soft);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+/* ---- Above and below the map ---- */
+
+.stage-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 1.05rem;
+}
+
+/* At the end of the line with the place. */
+.share {
+  margin-inline-start: auto;
+}
+
+.share svg {
+  display: none;
+}
+
+.breadcrumb li + li::before {
+  content: '\203A';
+  padding: 0 8px;
+  color: var(--ink-soft);
+}
+
+.breadcrumb [aria-current] {
+  font-weight: 650;
+}
+
+.totals {
+  color: var(--ink-soft);
+}
+
+.totals b {
+  color: var(--ink);
+}
+
+.totals:empty {
+  display: none;
+}
+
+.updating {
+  margin-inline-start: 10px;
+  font-style: italic;
+}
+
+.key {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.key-circle {
+  background: var(--circle);
+  border-radius: 50%;
+}
+
+/* As large as the ring on the map, in the room of the other signs. */
+.key.ring {
+  width: 8px;
+  height: 8px;
+  margin: 3px;
+}
+
+.key-hatch {
+  border: 1px solid var(--control);
+  background: repeating-linear-gradient(45deg, #788189 0 1px, #fdfcf9 1px 4px);
+}
+
+.key-control {
+  height: 0;
+  border-top: 2px dashed #3f4a53;
+}
+
+/* ---- Map ---- */
+
+.map-frame {
+  container-type: inline-size;
+  display: grid;
+  flex: 1;
+  grid-template-rows: minmax(360px, 1fr) auto auto;
+}
+
+.map-foot {
+  display: contents;
+}
+
+/* Where the browser has no WebGL, it is a list and stands alone. */
+.map-frame > .map {
+  grid-area: 1 / 1;
+  min-height: 0;
+}
+
+.map {
+  position: relative;
+  flex: 1;
+  min-height: 360px;
+  overflow: hidden;
+  background: #e6eaed;
+}
+
+.map-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+/* MapLibre sets `position: relative` on its container. */
+.map-canvas.maplibregl-map {
+  position: absolute;
+}
+
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  /* Not `hidden`, which still scrolls when a circle at the edge takes the focus. */
+  overflow: clip;
+  pointer-events: none;
+  /* MapLibre sets a font of its own on everything inside it. */
+  font: 14px / 1.45 'Noto Naskh Arabic', var(--sans);
+  color: var(--ink);
+  cursor: default;
+}
+
+.marker {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  pointer-events: auto;
+}
+
+.circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 700;
+  background: var(--circle);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px #fff;
+}
+
+.marker:hover .circle {
+  background: #12181c;
+}
+
+/* A tehsil's sign: one size, and hollow, so that it isn't read as a small circle. */
+.ring {
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  border: 1.6px solid var(--circle);
+  border-radius: 50%;
+}
+
+.marker:hover .ring {
+  background: var(--circle);
+}
+
+.marker.is-selected .circle {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px var(--ink);
+}
+
+.marker-label {
+  font-size: 12.5px;
+  line-height: 16px;
+  text-align: center;
+  text-shadow:
+    0 0 2px #fff,
+    0 0 2px #fff,
+    0 0 3px #fff,
+    0 0 4px #fff;
+}
+
+.marker-label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Arabic letters are smaller than Latin ones of the same size. The layout measures with these sizes (MapView, layout). */
+:root:not([data-script='latin']) :is(.marker-label bdi, .tehsil-name):not([lang='en']) {
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.marker:has(.ring) .marker-label {
+  font-weight: 500;
+}
+
+.marker.is-selected .ring {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px var(--ink);
+}
+
+.leaders {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  stroke: #3f4a53;
+  stroke-width: 1;
+}
+
+.tehsil-name {
+  position: absolute;
+  color: #5c6871;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow:
+    0 0 2px #fff,
+    0 0 3px #fff;
+}
+
+.map-home,
+.map-ground {
+  position: absolute;
+  top: 76px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  padding: 0;
+  background: var(--paper);
+  border: 0;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px rgb(0 0 0 / 10%);
+  pointer-events: auto;
+}
+
+.map-ground {
+  top: 112px;
+}
+
+.map-home:hover,
+.map-ground:hover {
+  background: #f0f2f3;
+}
+
+.map-home path,
+.map-ground path {
+  fill: none;
+  stroke: #333;
+  stroke-width: 2;
+}
+
+.map-ground path {
+  stroke-width: 1.7;
+}
+
+.map-ground[aria-pressed='true'] {
+  background: var(--accent);
+}
+
+.map-ground[aria-pressed='true'] path {
+  stroke: #fff;
+}
+
+/* For a finger. MapView keeps names clear of them there too. */
+@media (pointer: coarse) {
+  .map .maplibregl-ctrl-group button,
+  .map-home,
+  .map-ground {
+    width: 40px;
+    height: 40px;
+  }
+
+  .map-home {
+    top: 99px;
+  }
+
+  .map-ground {
+    top: 147px;
+  }
+}
+
+/* MapLibre's hint: a label above the legend, where MapLibre darkens the whole map for as long. */
+.map .maplibregl-cooperative-gesture-screen {
+  align-items: flex-end;
+  padding: 0 16px calc(var(--foot, 0px) + 12px);
+  background: none;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.map .maplibregl-cooperative-gesture-screen > * {
+  padding: 6px 14px;
+  background: rgb(28 37 44 / 92%);
+  border-radius: 18px;
+}
+
+/* On satellite pictures names are light on dark, since sand, forest and snow lie side by side. */
+.map[data-ground='satellite'] {
+  background: #10181d;
+}
+
+.map[data-ground='satellite'] :is(.marker-label, .tehsil-name) {
+  color: #fff;
+  text-shadow:
+    0 0 1px #0b1013,
+    0 0 2px #0b1013,
+    0 0 3px #0b1013,
+    0 0 4px #0b1013,
+    0 0 6px #0b1013;
+}
+
+.map[data-ground='satellite'] .circle {
+  box-shadow:
+    0 0 0 1.5px #fff,
+    0 0 4px 2px rgb(0 0 0 / 60%);
+}
+
+.map[data-ground='satellite'] .ring {
+  box-shadow:
+    0 0 0 1px #fff,
+    0 0 4px 1px rgb(0 0 0 / 60%);
+}
+
+.map[data-ground='satellite'] .marker.is-selected :is(.circle, .ring) {
+  box-shadow:
+    0 0 0 2px var(--ink),
+    0 0 0 5px #7fd6ff;
+}
+
+.map[data-ground='satellite'] .leaders {
+  stroke: #fff;
+  filter: drop-shadow(0 0 1px #0b1013);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  flex: none;
+  gap: 2px 14px;
+  padding: 5px 16px;
+  font-size: 12px;
+  line-height: 18px;
+  border-top: 1px solid var(--rule);
+}
+
+/* On a narrower map it would cover circles. The country leaves the bottom right free, so it is there in both writing
+   directions. The mouse goes through it to the map. */
+@container (min-width: 720px) {
+  .legend {
+    grid-area: 1 / 1;
+    place-self: end right;
+    margin: 10px;
+    z-index: 1;
+    flex-direction: column;
+    padding: 6px 10px;
+    background: rgb(255 255 255 / 92%);
+    border: 0;
+    border-radius: 6px;
+    pointer-events: none;
+  }
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Under the map, not on it: on the map it would cover land, or read as a label for the hatched area. */
+.map-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  flex: none; /* or a short column would cut its second line off */
+  min-height: 29px;
+  padding: 5px 16px;
+  font-size: 12.5px;
+  line-height: 18px;
+  background: var(--paper);
+  border-top: 1px solid var(--rule);
+}
+
+.tooltip {
+  position: absolute;
+  max-width: 260px;
+  padding: 6px 10px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 14%);
+  z-index: 2;
+}
+
+.tooltip > span {
+  display: block;
+}
+
+/* Beside the English name if there is room, else at the start of the next line. */
+.tooltip > :is(strong, .nastaliq) {
+  display: inline-block;
+}
+
+.tooltip .nastaliq {
+  line-height: 2;
+}
+
+.tooltip > strong {
+  margin-inline-end: 6px;
+}
+
+.map-fallback {
+  padding: 16px;
+  overflow: auto;
+}
+
+.map-fallback li {
+  margin-top: 6px;
+}
+
+/* ---- Articles ---- */
+
+.list-head {
+  position: sticky;
+  top: 0;
+  padding: 8px 14px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+  z-index: 1;
+}
+
+.list-head h2 {
+  font-size: 15px;
+  line-height: 21px;
+  overflow-wrap: anywhere; /* a searched word can be long */
+}
+
+.list-title a,
+.list-ways,
+.list-head p {
+  font-size: 13px;
+}
+
+.list-title a {
+  flex: none;
+}
+
+.list-ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  min-height: 20px;
+}
+
+.events-only {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.events-only input {
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.list.is-updating .articles {
+  opacity: 0.75;
+}
+
+.article {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.article h3 {
+  margin-bottom: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.article h3 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.article h3 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* The list's heading stays at the top and would cover what gets the focus on the way back. */
+.article :is(a, button),
+.more {
+  scroll-margin-top: 165px; /* in Urdu, with a heading of two lines and the button for new Articles */
+}
+
+/* Text whose language has a script style of its own, whatever the page's. */
+.latin {
+  font-family: var(--sans);
+}
+
+.nastaliq {
+  font-family: var(--nastaliq);
+}
+
+.naskh {
+  font-family: var(--naskh);
+}
+
+.article h3.naskh {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.article h3.nastaliq {
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 2.1;
+}
+
+/* A headline that a model translated: its sign, and the publisher's own. */
+.machine span {
+  display: inline-block;
+  padding: 0 7px;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  border: 1px solid var(--control);
+  border-radius: 9px;
+}
+
+.original {
+  margin: 3px 0 4px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.original > .nastaliq {
+  line-height: 2.1;
+}
+
+/* All about an Article in one line that wraps. */
+.article-facts,
+.article-sources,
+.what {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 10px;
+}
+
+.article-facts {
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+/* The Event type and its place stay together. */
+.what {
+  gap: 0 10px;
+}
+
+.earlier {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 6px;
+}
+
+/* Tall enough to tap, without spreading the lines of an Article apart. */
+.earlier a {
+  display: inline-block;
+  min-height: 24px;
+  margin-block: -2px;
+  padding-block: 2px;
+}
+
+.article-source {
+  color: var(--ink);
+}
+
+/* Links to tap. */
+a.article-source,
+.more-sources {
+  display: inline-block;
+  min-height: 24px;
+  padding-block: 2px;
+}
+
+/* Tall enough to tap, without spreading the lines of an Article apart. */
+.place {
+  min-height: 24px;
+  margin-block: -3px;
+  text-align: start;
+}
+
+.new-articles {
+  margin-top: 6px;
+  width: 100%;
+  font-weight: 600;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.tag {
+  font-weight: 600;
+}
+
+.more {
+  display: block;
+  margin: 12px auto 20px;
+}
+
+.list-message,
+.problem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px 14px;
+}
+
+.problem-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ---- Narrower windows ---- */
+
+@media (max-width: 1199px) {
+  .layout {
+    grid-template-columns: 224px minmax(0, 1fr) 312px;
+  }
+
+  /* All three just fit into a row, but not in every language. */
+  .quick button {
+    padding-inline: 1px;
+  }
+}
+
+/* Room for the header in one row. */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .tagline {
+    display: none;
+  }
+}
+
+@media (max-width: 899px) {
+  .app {
+    height: auto;
+  }
+
+  .choices-all .link,
+  .choices-more {
+    padding-block: 10px;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .rail,
+  .stage,
+  .list {
+    overflow: visible;
+    border: 0;
+  }
+
+  .rail {
+    display: none;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .rail.is-open,
+  .none-yet {
+    display: block;
+  }
+
+  .rail-head {
+    display: none;
+  }
+
+  .quick button {
+    min-height: 36px;
+    padding-block: 0;
+    font-size: 1rem;
+  }
+
+  .dates {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .field input,
+  .field select {
+    min-height: 36px;
+    min-width: 0;
+  }
+
+  .check,
+  .source-row {
+    min-height: 30px;
+  }
+
+  /* Always in reach, however long the list of Sources. */
+  .rail-end {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 12px -16px -12px;
+    padding: 8px 16px;
+    background: var(--paper);
+    border-top: 1px solid var(--rule);
+    z-index: 2; /* over the sign that the list goes on */
+  }
+
+  .rail-end :last-child {
+    flex: 1;
+    min-height: 44px;
+    padding: 0 12px;
+    color: #fff;
+    font-weight: 600;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+  }
+
+  /* Two rows: the name with About and the portal's language, and the search with the filters. */
+  .masthead {
+    position: relative; /* the suggestions take its width */
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 6px 8px;
+    padding: 8px 16px;
+  }
+
+  .brand-line {
+    display: block;
+    min-width: 0;
+    line-height: 1.2;
+  }
+
+  .news-language {
+    display: none;
+  }
+
+  .tagline {
+    overflow: hidden;
+    margin-bottom: -4px;
+    padding-bottom: 4px; /* dots below the last line of letters, as in Pashto, are cut off without it */
+    font-size: 12px;
+    line-height: 16px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* A translated headline is what one reads. Its sign and one line of the original share a line here. */
+  .machine {
+    float: inline-start;
+    margin-inline-end: 8px;
+  }
+
+  .article-facts {
+    clear: both;
+  }
+
+  .original {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+  }
+
+  .rail-toggle {
+    display: block;
+    min-height: 36px;
+    padding-block: 3px;
+  }
+
+  .search input {
+    min-height: 36px;
+  }
+
+  .search-popup {
+    top: calc(100% - 4px);
+    right: 16px;
+    left: 16px;
+  }
+
+  .search-subject {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+  }
+
+  .stage-head {
+    gap: 0;
+    padding-block: 7px;
+  }
+
+  .off-map li {
+    grid-template-columns: 1fr auto;
+  }
+
+  .off-map li > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  .search {
+    position: static;
+    grid-column: span 2;
+    max-width: none;
+  }
+
+  /* The map is the main thing on a phone's first screen: 60 to 65% of it, less only if one whole entry of the list wouldn't
+     fit below. svh: it keeps its size while the browser's bar comes and goes. */
+  .map-frame {
+    --around: 332px; /* what stands above the map, and the list's head with one entry, also below a path of two lines */
+    grid-template-rows: max(320px, 60vh) auto;
+    grid-template-rows: max(320px, 60svh, min(65svh, 100svh - var(--around))) auto;
+  }
+
+  .scroll-cue {
+    z-index: 1; /* over the head of the list, on a screen that ends there */
+  }
+
+  /* At the lower edge of the screen, though the list may begin below it: on a phone on its side, or on an enlarged page. */
+  .scroll-cue button {
+    position: fixed;
+    inset-block-end: 8px;
+    inset-inline-end: 12px;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    color: var(--accent);
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 50%;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 25%);
+    pointer-events: auto;
+  }
+
+  .list {
+    border-top: 1px solid var(--rule);
+    overflow-anchor: none; /* a taller head would push the first Article under itself */
+  }
+
+  /* One line where it fits, so that the list begins on the first screen. */
+  .list-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 16px;
+    padding-block: 6px;
+  }
+
+  .list-head > .list-title {
+    display: contents;
+  }
+
+  .list-title h2 {
+    flex: 1 1 50%;
+  }
+
+  .list-title a {
+    order: 1;
+  }
+
+  .list-head p {
+    flex-basis: 100%;
+    order: 2;
+  }
+
+  .article {
+    padding-block: 7px;
+  }
+
+  .article h3 {
+    margin-bottom: 2px;
+    line-height: 1.3;
+  }
+}
+
+/* A finger points at nothing, so here "Only" always shows, with room of its own. */
+@media (hover: none), (max-width: 899px) {
+  .event-row {
+    display: flex;
+  }
+
+  .event-row .check {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .event-row .link {
+    position: static;
+    flex: none;
+    min-width: 44px;
+    padding-inline: 0;
+    text-align: end;
+    opacity: 1;
+  }
+}
+
+/* ---- Portals in the Arabic script ---- */
+
+/* Nastaliq is small for its size and needs tall lines. */
+:root[data-script='nastaliq'] {
+  font-family: var(--nastaliq);
+  font-size: 16px;
+  line-height: 2;
+}
+
+:root[data-script='naskh'] {
+  font-family: var(--naskh);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+:root[dir='rtl'] [lang='en'] {
+  font-family: var(--sans);
+}
+
+:root[data-script='nastaliq'] :is(
+  .muted,
+  .hint,
+  .quick button,
+  .summary-note,
+  .search-detail,
+  .search-note,
+  .map-line,
+  .article-facts
+) {
+  font-size: 15px;
+}
+
+:root[dir='rtl'] .map-line {
+  line-height: 1.8;
+}
+
+/* In the map's font, on the map or under it. */
+:root[dir='rtl'] .legend {
+  font: 13px / 20px var(--naskh);
+}
+
+/* MapLibre's hint, inside the map's own left-to-right box. */
+:root[dir='rtl'] .maplibregl-cooperative-gesture-screen {
+  direction: rtl;
+  font-family: var(--naskh);
+}
+
+:root[data-script='nastaliq'] .stage-head {
+  gap: 0;
+}
+
+:root[data-script='nastaliq'] .list-head {
+  padding-bottom: 4px;
+}
+
+:root[data-script='nastaliq'] .list-head h2 {
+  font-size: 16px;
+  line-height: 32px;
+}
+
+:root[data-script='nastaliq'] :is(.list-ways, .list-head p) {
+  font-size: 15px;
+  line-height: 31px;
+}
+
+:root[data-script='nastaliq'] .article-facts {
+  gap: 0 12px;
+  line-height: 30px;
+}
+
+:root[data-script='naskh'] .article-facts {
+  font-size: 13.5px;
+  line-height: 24px;
+}
+
+:root[data-script='naskh'] .list-head h2 {
+  line-height: 25px;
+}
+
+@media (max-width: 899px) {
+  :root[data-script='nastaliq'] .tagline {
+    line-height: 22px;
+  }
+
+  :root[data-script='nastaliq'] .map-frame {
+    --around: 340px;
+  }
+
+  :root[dir='rtl'] .masthead {
+    gap: 4px 8px;
+    padding-block: 5px;
+  }
+
+  :root[dir='rtl'] .stage-head {
+    padding-block: 8px 3px;
+  }
+
+  :root[dir='rtl'] .list-head {
+    padding-block: 1px;
+  }
+
+  /* So that a whole entry fits below the map, also under a path of two lines. */
+  :root[data-script='nastaliq'] .stage-head {
+    padding-block: 6px 2px;
+  }
+
+  :root[data-script='nastaliq'] .list-head {
+    padding-block: 0;
+  }
+
+  :root[data-script='nastaliq'] .list-head h2 {
+    line-height: 28px;
+  }
+
+  .article h3.nastaliq {
+    font-size: 15px;
+    line-height: 28px;
+  }
+
+  .article h3.naskh {
+    font-size: 15.5px;
+    line-height: 25px;
+  }
+
+  :root[dir='rtl'] .article {
+    padding-block: 4px 5px;
+  }
+
+  :root[data-script='nastaliq'] .article-facts {
+    line-height: 26px;
+  }
+}
+
+/* On a narrow map the line follows the legend in one block, so "Showing provinces" ends its second line. */
+@media (max-width: 899px) {
+  @container (max-width: 719.98px) {
+    .map-foot {
+      display: flex;
+      flex-wrap: wrap;
+      grid-area: 1 / 1;
+      align-self: end;
+      gap: 2px 14px;
+      padding: 5px 16px;
+      background: rgb(255 255 255 / 92%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .map-foot :is(a, button) {
+      pointer-events: auto;
+    }
+
+    .legend,
+    .map-line {
+      display: contents;
+      font-size: 12px;
+      line-height: 18px;
+    }
+
+    :root[dir='rtl'] .map-line {
+      font: 13px / 20px var(--naskh);
+    }
+
+    .map-line > :first-child {
+      margin-inline-start: auto;
+      color: var(--ink-soft);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* A reader's own few colours: what is chosen, and the signs that are nothing but a colour. */
+@media (forced-colors: active) {
+  :is(.quick, .switch) button[aria-pressed='true'],
+  .search [role='option'][aria-selected='true'] {
+    color: HighlightText;
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .search [role='option'][aria-selected='true'] * {
+    color: inherit;
+  }
+
+  .circle,
+  .key-circle {
+    color: Canvas;
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+
+  .circle {
+    box-shadow: 0 0 0 1.5px Canvas;
+  }
+
+  .marker.is-selected :is(.circle, .ring) {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .map-home path,
+  .map-ground path,
+  .portal-language path {
+    stroke: ButtonText;
+  }
+
+  .map-ground[aria-pressed='true'] {
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .map-ground[aria-pressed='true'] path {
+    stroke: HighlightText;
+  }
+
+  .map[data-ground='satellite'] :is(.marker-label, .tehsil-name) {
+    background: Canvas;
+  }
+
+  .map .maplibregl-cooperative-gesture-screen > * {
+    border: 1px solid;
+  }
+}
+
+/* An upright phone: an entry's facts on one line, the Event type by its symbol, as on the map. */
+@media (max-width: 480px) {
+  /* The links beside the place have to fit on its line, or the map moves down. */
+  .stage-head .crumbs {
+    column-gap: 14px;
+  }
+
+  .article .tag-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .article-facts,
+  .article-sources,
+  .what {
+    column-gap: 7px;
+  }
+
+  :root[data-script='nastaliq'] .masthead :is(.button, input, select) {
+    min-height: 36px;
+    padding-block: 0;
+    line-height: 30px;
+  }
+}
+
+/* A phone's browser leaves about 660 px of the screen. The map and one whole entry need them more than the tagline does. */
+@media (max-width: 899px) and (max-height: 760px) {
+  .masthead {
+    gap: 4px 8px;
+    padding-block: 5px;
+  }
+
+  .masthead .tagline {
+    display: none;
+  }
+
+  :root .stage-head {
+    padding-block: 4px 3px;
+  }
+
+  :root[dir='rtl'] .stage-head {
+    flex-flow: row wrap;
+    align-items: baseline;
+    column-gap: 12px;
+  }
+
+  :root[dir='rtl'] .totals {
+    font-size: 14px;
+  }
+
+  /* The place and the totals fill their line, so the link is a button in the map's free upper corner. */
+  :root[dir='rtl'] .stage-head {
+    position: relative;
+  }
+
+  :root[dir='rtl'] .share {
+    position: absolute;
+    top: calc(100% + 11px);
+    inset-inline-end: 10px;
+    z-index: 1;
+  }
+
+  :root[dir='rtl'] .share a {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    background: var(--paper);
+    border-radius: 4px;
+    box-shadow: 0 0 0 2px rgb(0 0 0 / 10%);
+  }
+
+  :root[dir='rtl'] .share a > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  :root[dir='rtl'] .share svg {
+    display: block;
+  }
+
+  :root[data-script='nastaliq'] :is(.crumbs, .totals) {
+    line-height: 32px;
+  }
+
+  :root[data-script='naskh'] .stage-head {
+    padding-block: 2px 1px;
+  }
+
+  /* Longer, because it also says what is only listed. */
+  :root[data-script='naskh'] :is(.crumbs, .totals) {
+    font-size: 13px;
+    line-height: 19px;
+  }
+
+  :root[data-script='nastaliq'] .list-head h2 {
+    line-height: 26px;
+  }
+
+  /* The map shows that it is Pakistan. */
+  .crumbs > :first-child:has(li:only-child) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

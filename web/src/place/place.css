@@ -1,0 +1,635 @@
+/* The place pages, and what links to them on the map page. */
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 18px;
+}
+
+/* Where the two links would push the map down, the first stands alone. Both lead to the same page. */
+@media (max-width: 480px) {
+  .to-yours.has-new + a {
+    display: none;
+  }
+
+  /* From the right, a large count leaves no room for "Share" either. The map shows that it is Pakistan. */
+  :root[dir='rtl'] .crumbs:has(.has-new) > :first-child:has(li:only-child) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 380px) {
+  :root[dir='rtl'] .to-yours + a {
+    display: none;
+  }
+}
+
+/* The total stands on the same line there. */
+@media (max-width: 480px) and (max-height: 760px) {
+  :root[data-script='nastaliq'] .to-yours + a {
+    display: none;
+  }
+
+  :root[data-script='nastaliq'] .stage-head:has(.to-yours) {
+    column-gap: 6px;
+    font-size: 14px;
+  }
+
+  :root[data-script='nastaliq'] .new-ones {
+    display: none;
+  }
+}
+
+.list-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.brand {
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.waiting h1 {
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+}
+
+/* The columns of the map page, with the figures in the middle. The whole page scrolls, so it can be printed, and filters
+   and list stay in view beside it. The figures are in two parts, because in one column, and for a screen reader, the list
+   comes between them. */
+.place-layout {
+  display: grid;
+  grid-template: auto 1fr / 256px minmax(0, 1fr) 380px;
+}
+
+.place-layout > :is(.rail, .list) {
+  position: sticky;
+  top: 0;
+  grid-row: 1 / 3;
+  align-self: start;
+  max-height: 100vh;
+  max-height: 100dvh;
+  border: 0;
+}
+
+.place-layout > .list {
+  grid-column: 3;
+}
+
+.place-page,
+.place-rest {
+  container-type: inline-size;
+  grid-column: 2;
+  min-width: 0;
+  padding-inline: 24px;
+  border-inline: 1px solid var(--rule); /* theirs, but as tall as the page */
+}
+
+.place-page {
+  padding-top: 14px;
+}
+
+.place-rest {
+  grid-row: 2;
+  padding-bottom: 60px;
+}
+
+/* Until the first parts of the figures are there, what they would move isn't. The list beside the figures stays where it is. */
+.place-layout.is-waiting :is(.place-head ~ *, .place-rest) {
+  visibility: hidden;
+}
+
+@media (max-width: 899px) {
+  .place-layout.is-waiting > .list {
+    visibility: hidden;
+  }
+}
+
+.place-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.place-names {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 16px;
+}
+
+.place-names h1 {
+  font-size: 1.7rem;
+  line-height: 1.3;
+  outline: none;
+}
+
+.place-names p {
+  color: var(--ink-soft);
+  font-size: 1.3rem;
+}
+
+.place-section {
+  margin-top: 28px;
+}
+
+.section-head {
+  margin-bottom: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 16px;
+}
+
+.place-section h2 {
+  font-size: 1.15rem;
+}
+
+.place-section .article {
+  padding-inline: 0;
+}
+
+:is(.place-page, .place-rest) .is-updating,
+.place-rest.is-updating {
+  opacity: 0.75;
+}
+
+.place-rest.is-updating .is-updating {
+  opacity: 1; /* or it would be paler than the rest */
+}
+
+a.place {
+  display: inline-block;
+  padding-block: 3px; /* on the line of the Event type, whatever the height to tap */
+}
+
+/* ---- What stands out ---- */
+
+.stand-out > li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 0 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.stand-out .symbol {
+  margin-top: calc((1lh - 18px) / 2); /* in the middle of the first line */
+}
+
+.stand-out > li > :not(.symbol) {
+  grid-column: 2;
+}
+
+/* Smaller areas that stand out by the same Event type. */
+.stand-out-inside {
+  margin-top: 4px;
+  padding-inline-start: 10px;
+  border-inline-start: 2px solid var(--rule);
+}
+
+.stand-out-inside > li + li {
+  margin-top: 4px;
+}
+
+.stand-out-what {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  color: var(--ink-soft);
+}
+
+.stand-out-count {
+  margin-inline-start: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.stand-out-headline {
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.stand-out-headline:hover {
+  text-decoration: underline;
+}
+
+/* On a page in another script. */
+.stand-out .nastaliq {
+  line-height: 2;
+}
+
+.stand-out + .link {
+  margin-top: 8px;
+}
+
+/* ---- Your places: rows as above, under the name of each place ---- */
+
+.your-place {
+  margin-top: 14px;
+}
+
+.your-place + .stand-out + a {
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.your-quiet {
+  margin-top: 14px;
+}
+
+/* ---- Event types ---- */
+
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(150px, 230px) 1fr;
+  align-items: center;
+  gap: 10px;
+  min-height: 26px;
+}
+
+.bars .tag {
+  font-weight: 400;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bar > span {
+  min-width: 2px;
+  height: 14px;
+  background: var(--circle);
+  border-start-end-radius: 4px;
+  border-end-end-radius: 4px;
+  print-color-adjust: exact;
+  forced-color-adjust: none;
+}
+
+.bar b {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Against the period before, quieter than the figures of the page. */
+.compared {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.bars.is-compared li {
+  grid-template-columns: minmax(150px, 230px) 1fr 13em; /* fixed, or the bars of two rows could differ in scale */
+}
+
+td .compared {
+  display: block;
+  white-space: nowrap;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* ---- Tables ---- */
+
+.table-frame {
+  overflow-x: auto;
+}
+
+.table-frame table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-frame :is(th, td) {
+  padding: 5px 8px;
+  text-align: start;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--rule);
+}
+
+.table-frame :is(th, td):first-child {
+  padding-inline-start: 0;
+}
+
+.table-frame thead th {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  vertical-align: bottom;
+}
+
+.table-frame tbody th {
+  font-weight: 400;
+}
+
+.table-frame .number {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table-frame .tag {
+  font-weight: 400;
+}
+
+.table-frame + p {
+  margin-top: 8px;
+}
+
+.place-section > .switch {
+  margin-block: 2px 10px;
+}
+
+/* A heading that puts the table in its order. */
+.sort {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--accent);
+  font-weight: inherit;
+  text-align: inherit;
+}
+
+.sort:hover {
+  text-decoration: underline;
+}
+
+.more-rows {
+  margin-top: 10px;
+}
+
+/* A district's province, where it has no column. */
+.if-narrow {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.without {
+  margin-block: 12px 8px;
+}
+
+.trend-table {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.trend-table tbody th {
+  white-space: nowrap;
+}
+
+.trend-table .hint {
+  display: block;
+  white-space: normal;
+}
+
+.table-frame tfoot :is(th, td) {
+  font-weight: 600;
+}
+
+/* ---- Trend chart ---- */
+
+.trend-chart {
+  position: relative;
+  touch-action: pan-y; /* sideways, a finger reads the days */
+  cursor: default;
+}
+
+.trend-chart svg {
+  display: block;
+}
+
+.trend-chart:not(.is-pointed):has(:focus-visible) {
+  outline: 2px solid #0a5cc2;
+  outline-offset: 2px;
+}
+
+.trend-gap {
+  fill: #a87a1c;
+}
+
+.trend-grid {
+  stroke: rgb(27 34 40 / 14%);
+}
+
+.trend-axis {
+  stroke: var(--control);
+}
+
+.trend-chart text {
+  fill: var(--ink-soft);
+  font-size: 12px;
+}
+
+.trend-tick {
+  font-variant-numeric: tabular-nums;
+}
+
+.trend-column {
+  fill: var(--circle);
+  forced-color-adjust: none;
+}
+
+.trend-column.is-light {
+  fill: var(--control);
+}
+
+.trend-column.is-chosen {
+  fill: #12181c;
+}
+
+.trend-chosen {
+  fill: rgb(20 85 127 / 16%);
+}
+
+.trend-join line {
+  stroke: var(--accent);
+}
+
+.trend-join path {
+  fill: var(--accent);
+}
+
+.trend-details {
+  position: absolute;
+  top: calc(100% + 4px);
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  padding: 6px 10px;
+  background: var(--paper);
+  border: 1px solid var(--control);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 14%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.trend-value {
+  font-weight: 600;
+}
+
+.trend-chart + p {
+  margin-top: 8px;
+}
+
+.trend-key-gap,
+.trend-key-light {
+  display: inline-block;
+}
+
+.trend-key-gap {
+  height: 3px;
+  background: #a87a1c;
+  vertical-align: 3px;
+}
+
+.trend-key-light {
+  width: 10px;
+  height: 12px;
+  vertical-align: -1px;
+  background: var(--control);
+  border-radius: 3px 3px 0 0;
+}
+
+/* These colours could vanish on the reader's own background. */
+@media (forced-colors: active) {
+  .bar > span {
+    background: CanvasText;
+  }
+
+  .trend-column,
+  .trend-column.is-chosen {
+    fill: CanvasText;
+  }
+
+  .trend-column.is-light {
+    fill: GrayText;
+  }
+
+  .trend-chart text {
+    fill: CanvasText;
+  }
+
+  .trend-key-gap,
+  .trend-key-light {
+    forced-color-adjust: none;
+  }
+
+  .trend-key-light {
+    background: GrayText;
+  }
+}
+
+@media (max-width: 1199px) {
+  .place-layout {
+    grid-template-columns: 224px minmax(0, 1fr) 312px;
+  }
+}
+
+@media (max-width: 899px) {
+  .place-layout {
+    display: block;
+  }
+
+  .place-layout > :is(.rail, .list) {
+    position: static;
+    max-height: none;
+  }
+
+  .place-layout > .rail {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .place-layout > .list {
+    margin-top: 24px;
+    border-block: 1px solid var(--rule);
+  }
+
+  .place-layout > .list > .list-head:last-child {
+    border-bottom: 0; /* an empty list ends with it */
+  }
+
+  .place-page,
+  .place-rest {
+    padding-inline: 16px;
+    border: 0;
+  }
+
+  .place-page {
+    padding-top: 12px;
+  }
+}
+
+/* On a phone, and in the middle of a narrow window. */
+@container (max-width: 560px) {
+  .stand-out-count {
+    margin-inline-start: 0;
+  }
+
+  .bars li,
+  .bars.is-compared li {
+    grid-template-columns: minmax(0, 11em) 1fr;
+  }
+
+  /* On a line of its own, below the bar. */
+  .bars .compared {
+    grid-column: 2;
+    margin-top: -10px;
+    padding-bottom: 4px;
+  }
+
+  .table-frame :is(th, td) {
+    padding-inline: 4px;
+  }
+
+  .table-frame thead th {
+    font-size: 0.82rem;
+  }
+}
+
+@container (max-width: 480px) {
+  .if-wide {
+    display: none;
+  }
+}
+
+@container (min-width: 480.01px) {
+  .if-narrow {
+    display: none;
+  }
+}
+
+/* ---- Portals in the Arabic script ---- */
+
+:root[data-script='nastaliq'] .place-names h1 {
+  line-height: 2;
+}
+
+:root[dir='rtl'] .trend-chart text {
+  font: 13px var(--naskh);
+}
+
+:root[data-script='nastaliq'] .bars li {
+  min-height: 34px;
+}
+
+:root[data-script='nastaliq'] .table-frame thead th {
+  font-size: 15px;
+}
