@@ -94,7 +94,7 @@ All 626 places have a page of their own. See what's making news there, what kind
 
 No database. No framework on the server. No build step. No packages to install.
 
-NAaaS is a single Node process that keeps two months of news in memory. On a laptop, half of all answers are back within 4 milliseconds, and the whole site packs into less than 5 MB.
+NAaaS is a single Node process that keeps two months of news in memory. On a laptop, half of all answers are back within 2 milliseconds, and the whole site packs into less than 5 MB.
 
 ## Private by design
 
@@ -125,7 +125,7 @@ Want it online? The [hosting guide](docs/pilot.md) has the steps for Google Anti
 
 ## Credits
 
-The news belongs to its publishers. NAaaS shows headlines and links to the originals, never the articles themselves. Should something be corrected or taken down? [Open an issue](https://github.com/Danyal-Faheem/NAaaS/issues).
+The news belongs to its publishers. NAaaS shows headlines, or the opening line of a post that has none, and links to the originals. The articles themselves stay with their publishers. Should something be corrected or taken down? [Open an issue](https://github.com/Danyal-Faheem/NAaaS/issues).
 
 Boundaries: [HDX COD-AB](https://data.humdata.org/dataset/cod-ab-pak), CC BY-IGO 3.0, simplified and corrected in a few places. They don't imply official endorsement or acceptance. Symbols: [Phosphor Icons](https://phosphoricons.com), MIT. Fonts: Noto Nastaliq Urdu and Noto Naskh Arabic, SIL Open Font License. Map: [MapLibre GL JS](https://maplibre.org), BSD 3-Clause. Interface: [React](https://react.dev), MIT. The licences are in [`page/licences`](page/licences).
 

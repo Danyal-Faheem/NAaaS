@@ -10,7 +10,7 @@ A fixed copy of NAaaS that anyone can open: English and Urdu, 1 November to 29 D
 | Place pages with trend, comparison and "What stands out" | Yes | They work on fixed news too |
 | English and Urdu, portal and news | Yes | The two languages in which every Article gets a place |
 | Sindhi, Pashto, Punjabi, Balochi | No | They are part of the full version |
-| 39 Sources | Yes | Headline and link only, never the text |
+| 39 Sources | Yes | Headline and link only. A post without a headline shows its opening line, at most 200 letters |
 | Reports on sexual violence, suicide, blasphemy, children and the like | No, as far as a list of words finds them | People in them could be found |
 | New news, saved places, collection status | No | Nothing changes in a fixed copy |
 | Publishers' logos | No | They are theirs. The first letter stands in |
