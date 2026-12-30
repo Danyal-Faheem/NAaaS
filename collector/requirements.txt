@@ -1,6 +1,6 @@
 # Pinned, because another version may extract a text differently.
 babel==2.19.0
-certifi==2026.7.22
+certifi==2026.11.20
 charset-normalizer==3.5.1
 courlan==1.4.0
 dateparser==1.5.1
@@ -17,5 +17,5 @@ six==1.17.0
 tld==0.13.2
 trafilatura==2.2.0
 tzlocal==5.4.5
-urllib3==2.7.0
+urllib3==2.8.1
 zstandard==0.26.0

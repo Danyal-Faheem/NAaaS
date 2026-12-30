@@ -2,6 +2,10 @@
 
 The versions of NAaaS, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org).
 
+## Unreleased
+
+- Updated certifi and urllib3 in the collector, and pytest in the tests, to versions without known security problems.
+
 ## [2.0.0] - 2026-12-30
 
 NAaaS, built anew: live news from 73 sites, on a map that goes down to the tehsil, in six languages.
