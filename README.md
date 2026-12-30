@@ -151,10 +151,10 @@ flowchart LR
 | [`web/`](web) | The map, the lists and the place pages | React, TypeScript, MapLibre |
 | [`tools/`](tools) | Makes the map's shapes, the place lists, the satellite pictures and the logos | Python |
 
-**The AI is ours.** Two language models do the reading, both fine-tuned on Pakistani news:
+**The AI is ours, and you can have it.** Two language models do the reading, both fine-tuned on Pakistani news. Download them from the [NAaaS collection on Hugging Face](https://huggingface.co/collections/danyalfaheem/naaas-6b351d2b9e38459c936613c6):
 
-- **Where it happened:** MuRIL, trained on 14,640 articles, picks the main place out of all the places that a story names.
-- **What happened:** mmBERT tells 13 kinds of events apart. Its newest version learned from more than 54,000 articles.
+- **Where it happened:** [naaas-place-muril](https://huggingface.co/danyalfaheem/naaas-place-muril) picks the main place out of all the places that a story names. It learned from 14,640 articles in English and Urdu.
+- **What happened:** [naaas-events-mmbert](https://huggingface.co/danyalfaheem/naaas-events-mmbert) tells 13 kinds of events apart in English, Urdu, Sindhi and Pashto. It learned from more than 53,000 articles. The portal runs earlier versions of it.
 
 Both are small enough for an ordinary processor. The live portal runs on one laptop and calls no outside AI service.
 

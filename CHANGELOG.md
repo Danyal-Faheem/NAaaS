@@ -4,6 +4,7 @@ The versions of NAaaS, newest first. The format follows [Keep a Changelog](https
 
 ## Unreleased
 
+- Published both models on [Hugging Face](https://huggingface.co/collections/danyalfaheem/naaas-6b351d2b9e38459c936613c6), with model cards, figures and code examples.
 - Updated certifi and urllib3 in the collector, and pytest in the tests, to versions without known security problems.
 
 ## [2.0.0] - 2026-12-30
