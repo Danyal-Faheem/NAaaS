@@ -15,7 +15,7 @@ A fixed copy of NAaaS that anyone can open: English and Urdu, 1 November to 29 D
 | New news, saved places, collection status | No | Nothing changes in a fixed copy |
 | Publishers' logos | No | They are theirs. The first letter stands in |
 | Satellite pictures | No | 47 MB in many small files |
-| CSV file of the Articles | No | The headlines belong to their publishers, so they aren't handed out in bulk |
+| CSV file of the Articles | No | It is part of the full version |
 | Search engines and AI crawlers | Kept out | A header tells search engines not to list the pages, and `robots.txt` refuses AI crawlers |
 
 ## What it needs

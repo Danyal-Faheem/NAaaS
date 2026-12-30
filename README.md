@@ -8,7 +8,7 @@
 <h1 align="center">Pakistan's news, on one map</h1>
 
 <p align="center">
-  37,000 headlines from 39 news sites. 15,000 of them on the map, all of them searchable.<br>
+  37,000 headlines from 39 news sites. 15,000 of them tied to a place, all of them searchable.<br>
   In English and Urdu, from the whole country down to your tehsil.
 </p>
 
@@ -16,6 +16,8 @@
   <a href="#zoom-in-on-what-matters">Features</a> ·
   <a href="#run-it-in-a-minute">Run it</a> ·
   <a href="docs/pilot.md">Hosting guide</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="https://github.com/Danyal-Faheem/NAaaS">Full version</a> ·
   <a href="https://github.com/Danyal-Faheem/NAaaS/issues">Contact</a>
 </p>
 
@@ -35,7 +37,7 @@ What happened in your district this week? With NAaaS you know at a glance.
 
 It takes the news of 39 Pakistani sites, works out where each story happened and what kind of event it is, and brings it all together on one map. Two language models, fine-tuned by us on Pakistani news, do the reading. You do the exploring.
 
-This is the pilot: every feature below, on the news of 1 November to 29 December 2026.
+This is the pilot: every feature below, on the news of 1 November to 29 December 2026. The [full version](https://github.com/Danyal-Faheem/NAaaS) adds live news, four more languages and satellite pictures.
 
 ## Zoom in on what matters
 
