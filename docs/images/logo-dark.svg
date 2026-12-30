@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 72" role="img" aria-label="NAaaS">
+  <path d="M34 4C19.600 4 8 15.600 8 30c0 18.500 21.300 34.200 24.900 36.700a2 2 0 0 0 2.300 0C38.800 64.200 60 48.500 60 30 60 15.600 48.400 4 34 4z" fill="#4c9bd6"/>
+  <circle cx="34" cy="29" r="13" fill="#ffffff"/>
+  <circle cx="34" cy="29" r="6" fill="#b8123f"/>
+  <text x="76" y="53" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.500" fill="#f2f5f7">NAaaS</text>
+</svg>
