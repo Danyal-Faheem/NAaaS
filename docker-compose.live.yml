@@ -1,0 +1,115 @@
+# The live portal: it collects news, places it and shows it. README.md says what it needs.
+# Copy .env.example to .env first. Start: docker compose -f docker-compose.live.yml up -d
+name: naaas-live
+
+services:
+  # Fetches news every 30 minutes, back-fills archives, and extracts text. No models.
+  # The fixed container name stops a second collector from starting against the same Sources.
+  collector:
+    build: ./collector
+    image: naaas-collector:1
+    container_name: naaas-collector
+    restart: unless-stopped
+    stop_grace_period: 30s
+    user: "${HOST_UID:-501}:${HOST_GID:-20}"
+    mem_limit: 1g         # one thread per Source
+    memswap_limit: 1g
+    cpus: 2.0             # with one, new Articles waited 20 minutes for their text after a start
+    pids_limit: 256
+    environment:
+      TZ: UTC
+      COLLECTOR_DATA: /data
+      POLL_MINUTES: "30"
+      BACKFILL_DAYS: ${BACKFILL_DAYS:-30}   # how far back to fetch older news
+      ARCHIVE_DAY_QUOTA: "100000"        # no daily limit: fetch every listed Article
+      ARCHIVE_MAX_PER_SOURCE: "1000000"
+      ARCHIVE_DAYS_SINCE: ${SHOWN_SINCE:-2026-12-15}    # the days on the map: the status says how complete each is
+      ARCHIVE_FIRST_SINCE: ${ARCHIVE_FIRST_SINCE:-2026-12-15}   # days from here on are fetched first
+      HOLD_SOURCES: "app,bol,chitral_today"   # leave these alone
+      DATA_CAP_GIB: "20"           # the most that the folder may hold
+      ARCHIVE_STOP_GIB: "15"       # from here on only new news is fetched
+      FREE_FLOOR_GIB: "20"         # with less free space than this nothing is fetched
+      PACK_PAGES: ${PACK_PAGES:-0}   # 1 moves stored pages older than a day into one compressed file per Source
+    volumes:
+      - ${COLLECTOR_DATA_DIR:?set COLLECTOR_DATA_DIR in .env}:/data
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  db:
+    build: ./db
+    image: naaas-db:1
+    restart: unless-stopped
+    mem_limit: 1536m
+    shm_size: 256m
+    # Set for one fast disk and this memory limit. Without jit, because compiling a query takes longer than answering it.
+    command: postgres -c shared_buffers=256MB -c effective_cache_size=768MB -c work_mem=64MB -c random_page_cost=1.1 -c jit=off
+    environment:
+      POSTGRES_DB: naaas
+      POSTGRES_USER: naaas
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+    volumes:
+      - db:/var/lib/postgresql/data
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U naaas -d naaas"]
+      interval: 5s
+      retries: 12
+
+  # Places each Article and gives it an Event type. No outside network: everything it needs is on disk.
+  worker:
+    build: ./worker
+    image: naaas-worker:1
+    restart: unless-stopped
+    mem_limit: 3400m   # with three models it holds 2.6 GB and has 0.5 GB swapped out
+    cpus: 1.0         # so that the computer stays free for other work; with more it only catches up sooner
+    cpu_shares: 256   # gives way to the site, the database and the collector
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DATABASE_URL: postgresql://naaas:${DB_PASSWORD}@db/naaas
+      PROCESS_SINCE: ${SHOWN_SINCE:-2026-12-15}
+      SHOWN_SINCE: ${SHOWN_SINCE:-2026-12-15}   # the first day on the site
+      STORIES: ${STORIES:-off}    # "on" joins the reports of one event; the site doesn't show that yet
+      MODEL_THREADS: "1"          # one for each of the
+      SIDE_BY_SIDE: "4"           # Articles worked on at the same time
+    volumes:
+      - ./data:/data:ro
+      - ${COLLECTOR_DATA_DIR}:/collector:ro
+    networks: [internal]
+
+  api:
+    build: ./api
+    image: naaas-api:1
+    restart: unless-stopped
+    mem_limit: 512m
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DATABASE_URL: postgresql://naaas:${DB_PASSWORD}@db/naaas
+    networks: [internal]
+
+  # The map. The only service with a published port, and only this computer can reach it.
+  web:
+    build: ./web
+    image: naaas-web:1
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    volumes:
+      - ./data/logos:/usr/share/nginx/html/logos:ro
+      - ./data/satellite:/usr/share/nginx/html/satellite:ro
+    mem_limit: 128m
+    cpus: 1.0
+    pids_limit: 128
+    networks: [internal, edge]
+
+volumes:
+  db:
+
+networks:
+  internal:
+    internal: true
+  edge:

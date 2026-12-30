@@ -1,0 +1,53 @@
+# The portal with two weeks of sample news. It fetches nothing. Start: docker compose up -d
+# The live portal, which collects news itself, is in docker-compose.live.yml.
+name: naaas
+
+services:
+  # Loads sample/news.sql.gz when it starts for the first time.
+  db:
+    build: ./db
+    image: naaas-db:1
+    restart: unless-stopped
+    mem_limit: 1g
+    shm_size: 128m
+    environment:
+      POSTGRES_DB: naaas
+      POSTGRES_USER: naaas
+      POSTGRES_PASSWORD: sample   # only the api can reach the database, and it holds nothing but the sample
+    volumes:
+      - ./sample/news.sql.gz:/docker-entrypoint-initdb.d/news.sql.gz:ro
+      - db:/var/lib/postgresql/data
+    networks: [internal]
+    healthcheck:   # over TCP, which the database answers only once the sample is loaded
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U naaas -d naaas"]
+      interval: 2s
+      retries: 60
+
+  api:
+    build: ./api
+    image: naaas-api:1
+    restart: unless-stopped
+    mem_limit: 512m
+    depends_on:
+      db: {condition: service_healthy}
+    environment:
+      DATABASE_URL: postgresql://naaas:sample@db/naaas
+    networks: [internal]
+
+  web:
+    build: ./web
+    image: naaas-web:1
+    restart: unless-stopped
+    depends_on: [api]
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    mem_limit: 128m
+    networks: [internal, edge]
+
+volumes:
+  db:
+
+networks:
+  internal:
+    internal: true
+  edge:
